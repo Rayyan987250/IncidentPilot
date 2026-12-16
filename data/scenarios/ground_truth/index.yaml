@@ -1,0 +1,45 @@
+# rag_ingest: false
+schema_version: 1
+status: draft
+updated: "2026-12-16"
+architecture_ref: ARC-SYS-001
+note: Stage 3 architecture remains draft until user approval of Stage 4.
+
+scenarios:
+  - id: IP-01-A
+    family: IP-01
+    title: Application connection-pool exhaustion
+    file: IP-01-A.yaml
+  - id: IP-01-B
+    family: IP-01
+    title: PostgreSQL server connection exhaustion
+    file: IP-01-B.yaml
+  - id: IP-01-C
+    family: IP-01
+    title: Slow queries holding connections
+    file: IP-01-C.yaml
+  - id: IP-01-D
+    family: IP-01
+    title: Idle-in-transaction leak
+    file: IP-01-D.yaml
+  - id: IP-01-E
+    family: IP-01
+    title: Synchronized pool recycle (jitter disabled)
+    file: IP-01-E.yaml
+  - id: IP-02
+    family: IP-02
+    title: PayOrbis timeout with unknown capture outcome
+    file: IP-02.yaml
+  - id: IP-03
+    family: IP-03
+    title: Notification queue backlog (stuck consumers)
+    file: IP-03.yaml
+  - id: IP-04
+    family: IP-04
+    title: MsgGrid credential rotation split-brain
+    file: IP-04.yaml
+  - id: IP-05
+    family: IP-05
+    title: Conflicting and incomplete checkout evidence
+    file: IP-05.yaml
+    expected_outcome: inconclusive

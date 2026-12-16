@@ -1,0 +1,1 @@
+{"ts":"2026-07-11T02:48:00Z","service":"payment-service","env":"production","artifact":"payment-service:1.12.4","started_at":"2026-07-11T02:48:00Z","finished_at":"2026-07-11T02:55:00Z","config":{"POOL_RECYCLE_SECONDS":900,"POOL_RECYCLE_JITTER_SECONDS":0}}

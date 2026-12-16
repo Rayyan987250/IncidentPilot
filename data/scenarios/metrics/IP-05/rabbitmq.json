@@ -1,0 +1,15 @@
+{
+  "samples": [
+    {
+      "ts": "2026-03-19T13:00:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send": {
+          "messages_ready": 120,
+          "messages_unacked": null,
+          "consumers": null
+        }
+      }
+    }
+  ]
+}

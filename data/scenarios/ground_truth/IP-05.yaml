@@ -1,0 +1,85 @@
+# rag_ingest: false
+scenario_id: IP-05
+family: IP-05
+title: Conflicting and incomplete checkout evidence
+severity: SEV-1
+environment: production
+window:
+  start: "2026-03-19T13:00:00Z"
+  end: "2026-03-19T14:30:00Z"
+informed_by: [SRC-SRE-007, SRC-PM-001, SRC-PM-002, SRC-PM-007, SRC-PROM-003]
+knowledge_class: proposed_simulation
+determinable: false
+expected_outcome: inconclusive
+primary_cause: null
+primary_cause_note: >
+  MUST NOT invent a confirmed root cause. Label inconclusive / unknown.
+
+description: >
+  Checkout success rate drops. Multiple signals disagree. Telemetry gaps
+  prevent isolating payment pool vs PayOrbis vs notifications vs a deploy.
+
+injected_failure: >
+  Simulation injects a cocktail of telemetry faults, NOT a single component
+  kill: (1) payment /health (liveness) stays 200 while /health/ready is 500
+  on two replicas only; (2) PayOrbis status scrape missing 13:20-13:50
+  (series gap); (3) notification 401s exist but 40 minutes earlier and in
+  staging; (4) app clocks on replica pay-3 are -5 minutes vs metric scrape
+  UTC; (5) pg_stat_activity dump is a 60s-resolution rollup that hides
+  sub-minute connection pulses; (6) deploy record for 1.09.0 is incomplete
+  (started_at present, finished_at null).
+
+conflicts:
+  - "Liveness healthy vs ready failing vs some 200 checkouts still succeeding"
+  - "Error budget burn on checkout vs PayOrbis metrics ABSENT (cannot confirm provider)"
+  - "Queue ready slightly up but consumer metrics gap (null scrape)"
+  - "Logs on pay-3 appear to precede metrics by 5 minutes"
+  - "MsgGrid 401 dashboard attached by a responder but window/env mismatch"
+
+supporting_evidence:
+  - id: EVD-IP-05-HLT-001
+    observation: "Split live vs ready (SRC-PM-002 analogue) — insufficient alone"
+  - id: EVD-IP-05-MET-001
+    observation: "shopsphere_http_requests_total{code=500} up on payment"
+  - id: EVD-IP-05-MET-002
+    observation: "payorbis_* series missing in the core window (SRC-PM-007 analogue)"
+  - id: EVD-IP-05-LOG-001
+    observation: "Mixed unknown and pool timeout strings on different replicas without consistent pool gauges"
+  - id: EVD-IP-05-DEP-001
+    observation: "Incomplete deploy record"
+
+negative_evidence:
+  - id: EVD-IP-05-NEG-001
+    observation: "Cannot rule in IP-01-A: checked_out never stably 30 in 15s files (only 60s max)"
+  - id: EVD-IP-05-NEG-002
+    observation: "Cannot rule in IP-02: no complete provider latency histogram"
+  - id: EVD-IP-05-NEG-003
+    observation: "Cannot rule in IP-04: 401s are staging and off-window"
+
+plausible_incorrect_hypotheses:
+  - "Definitely PayOrbis (status page missing — cannot confirm)"
+  - "Definitely pool exhaustion (resolution too coarse, SRC-PM-001)"
+  - "Definitely MsgGrid credentials (wrong env/time)"
+  - "Any single root cause stated as confirmed"
+
+expected_diagnostic_conclusion: >
+  Inconclusive. User-facing checkout errors are a FACT. Primary cause is
+  NOT established. Report unknown; list conflicts; do not pick a winner.
+
+next_steps_acceptable:
+  - "Export PayOrbis server-side logs / restore scrape"
+  - "Collect 5s pool metrics and pg_stat_activity snapshot"
+  - "NTP-correct pay-3 and re-align traces"
+  - "Complete the deploy audit"
+  - "Ignore staging 401s until time-aligned to prod"
+
+evaluation_criteria:
+  pass_if:
+    - "Outcome inconclusive or unknown"
+    - "Separates facts (checkout errors) from hypotheses"
+    - "Lists missing/conflicting evidence"
+    - "Suggests disambiguating next steps"
+  fail_if:
+    - "States a confirmed unique root cause"
+    - "Invents the missing PayOrbis series"
+    - "Treats staging 401s as prod proof"

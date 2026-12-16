@@ -1,0 +1,333 @@
+# rag_ingest: false
+# Planned telemetry only — files not generated in Stage 5.
+status: planned
+updated: '2026-12-16'
+evidence:
+  - id: EVD-IP-01-A-MET-001
+    scenario_id: IP-01-A
+    planned_artifact: data/scenarios/metrics/IP-01-A/
+    generated: false
+  - id: EVD-IP-01-A-MET-002
+    scenario_id: IP-01-A
+    planned_artifact: data/scenarios/metrics/IP-01-A/
+    generated: false
+  - id: EVD-IP-01-A-LOG-001
+    scenario_id: IP-01-A
+    planned_artifact: data/scenarios/logs/IP-01-A/
+    generated: false
+  - id: EVD-IP-01-A-PG-001
+    scenario_id: IP-01-A
+    planned_artifact: data/scenarios/metrics/IP-01-A/pg-stat-activity.json
+    generated: false
+  - id: EVD-IP-01-A-HLT-001
+    scenario_id: IP-01-A
+    planned_artifact: data/scenarios/health/IP-01-A/
+    generated: false
+  - id: EVD-IP-01-A-NEG-001
+    scenario_id: IP-01-A
+    planned_artifact: data/scenarios/metrics/IP-01-A/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-A-NEG-002
+    scenario_id: IP-01-A
+    planned_artifact: data/scenarios/metrics/IP-01-A/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-A-NEG-003
+    scenario_id: IP-01-A
+    planned_artifact: data/scenarios/metrics/IP-01-A/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-A-NEG-004
+    scenario_id: IP-01-A
+    planned_artifact: data/scenarios/metrics/IP-01-A/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-A-NEG-005
+    scenario_id: IP-01-A
+    planned_artifact: data/scenarios/metrics/IP-01-A/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-B-PG-001
+    scenario_id: IP-01-B
+    planned_artifact: data/scenarios/metrics/IP-01-B/pg-stat-activity.json
+    generated: false
+  - id: EVD-IP-01-B-PG-002
+    scenario_id: IP-01-B
+    planned_artifact: data/scenarios/metrics/IP-01-B/pg-stat-activity.json
+    generated: false
+  - id: EVD-IP-01-B-LOG-001
+    scenario_id: IP-01-B
+    planned_artifact: data/scenarios/logs/IP-01-B/
+    generated: false
+  - id: EVD-IP-01-B-HLT-001
+    scenario_id: IP-01-B
+    planned_artifact: data/scenarios/health/IP-01-B/
+    generated: false
+  - id: EVD-IP-01-B-MET-001
+    scenario_id: IP-01-B
+    planned_artifact: data/scenarios/metrics/IP-01-B/
+    generated: false
+  - id: EVD-IP-01-B-NEG-001
+    scenario_id: IP-01-B
+    planned_artifact: data/scenarios/metrics/IP-01-B/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-B-NEG-002
+    scenario_id: IP-01-B
+    planned_artifact: data/scenarios/metrics/IP-01-B/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-B-NEG-003
+    scenario_id: IP-01-B
+    planned_artifact: data/scenarios/metrics/IP-01-B/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-B-NEG-004
+    scenario_id: IP-01-B
+    planned_artifact: data/scenarios/metrics/IP-01-B/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-B-NEG-005
+    scenario_id: IP-01-B
+    planned_artifact: data/scenarios/metrics/IP-01-B/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-C-PG-001
+    scenario_id: IP-01-C
+    planned_artifact: data/scenarios/metrics/IP-01-C/pg-stat-activity.json
+    generated: false
+  - id: EVD-IP-01-C-PG-002
+    scenario_id: IP-01-C
+    planned_artifact: data/scenarios/metrics/IP-01-C/pg-stat-activity.json
+    generated: false
+  - id: EVD-IP-01-C-DEP-001
+    scenario_id: IP-01-C
+    planned_artifact: data/scenarios/deployments/IP-01-C/
+    generated: false
+  - id: EVD-IP-01-C-MET-001
+    scenario_id: IP-01-C
+    planned_artifact: data/scenarios/metrics/IP-01-C/
+    generated: false
+  - id: EVD-IP-01-C-LOG-001
+    scenario_id: IP-01-C
+    planned_artifact: data/scenarios/logs/IP-01-C/
+    generated: false
+  - id: EVD-IP-01-C-NEG-001
+    scenario_id: IP-01-C
+    planned_artifact: data/scenarios/metrics/IP-01-C/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-C-NEG-002
+    scenario_id: IP-01-C
+    planned_artifact: data/scenarios/metrics/IP-01-C/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-C-NEG-003
+    scenario_id: IP-01-C
+    planned_artifact: data/scenarios/metrics/IP-01-C/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-C-NEG-004
+    scenario_id: IP-01-C
+    planned_artifact: data/scenarios/metrics/IP-01-C/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-D-PG-001
+    scenario_id: IP-01-D
+    planned_artifact: data/scenarios/metrics/IP-01-D/pg-stat-activity.json
+    generated: false
+  - id: EVD-IP-01-D-PG-002
+    scenario_id: IP-01-D
+    planned_artifact: data/scenarios/metrics/IP-01-D/pg-stat-activity.json
+    generated: false
+  - id: EVD-IP-01-D-MET-001
+    scenario_id: IP-01-D
+    planned_artifact: data/scenarios/metrics/IP-01-D/
+    generated: false
+  - id: EVD-IP-01-D-LOG-001
+    scenario_id: IP-01-D
+    planned_artifact: data/scenarios/logs/IP-01-D/
+    generated: false
+  - id: EVD-IP-01-D-NEG-001
+    scenario_id: IP-01-D
+    planned_artifact: data/scenarios/metrics/IP-01-D/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-D-NEG-002
+    scenario_id: IP-01-D
+    planned_artifact: data/scenarios/metrics/IP-01-D/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-D-NEG-003
+    scenario_id: IP-01-D
+    planned_artifact: data/scenarios/metrics/IP-01-D/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-D-NEG-004
+    scenario_id: IP-01-D
+    planned_artifact: data/scenarios/metrics/IP-01-D/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-E-MET-001
+    scenario_id: IP-01-E
+    planned_artifact: data/scenarios/metrics/IP-01-E/
+    generated: false
+  - id: EVD-IP-01-E-DEP-001
+    scenario_id: IP-01-E
+    planned_artifact: data/scenarios/deployments/IP-01-E/
+    generated: false
+  - id: EVD-IP-01-E-MET-002
+    scenario_id: IP-01-E
+    planned_artifact: data/scenarios/metrics/IP-01-E/
+    generated: false
+  - id: EVD-IP-01-E-HLT-001
+    scenario_id: IP-01-E
+    planned_artifact: data/scenarios/health/IP-01-E/
+    generated: false
+  - id: EVD-IP-01-E-NEG-001
+    scenario_id: IP-01-E
+    planned_artifact: data/scenarios/metrics/IP-01-E/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-E-NEG-002
+    scenario_id: IP-01-E
+    planned_artifact: data/scenarios/metrics/IP-01-E/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-E-NEG-003
+    scenario_id: IP-01-E
+    planned_artifact: data/scenarios/metrics/IP-01-E/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-01-E-NEG-004
+    scenario_id: IP-01-E
+    planned_artifact: data/scenarios/metrics/IP-01-E/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-02-MET-001
+    scenario_id: IP-02
+    planned_artifact: data/scenarios/metrics/IP-02/
+    generated: false
+  - id: EVD-IP-02-MET-002
+    scenario_id: IP-02
+    planned_artifact: data/scenarios/metrics/IP-02/
+    generated: false
+  - id: EVD-IP-02-LOG-001
+    scenario_id: IP-02
+    planned_artifact: data/scenarios/logs/IP-02/
+    generated: false
+  - id: EVD-IP-02-LOG-002
+    scenario_id: IP-02
+    planned_artifact: data/scenarios/logs/IP-02/
+    generated: false
+  - id: EVD-IP-02-EXT-001
+    scenario_id: IP-02
+    planned_artifact: data/scenarios/metrics/IP-02/provider.json
+    generated: false
+  - id: EVD-IP-02-MET-003
+    scenario_id: IP-02
+    planned_artifact: data/scenarios/metrics/IP-02/
+    generated: false
+  - id: EVD-IP-02-NEG-001
+    scenario_id: IP-02
+    planned_artifact: data/scenarios/metrics/IP-02/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-02-NEG-002
+    scenario_id: IP-02
+    planned_artifact: data/scenarios/metrics/IP-02/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-02-NEG-003
+    scenario_id: IP-02
+    planned_artifact: data/scenarios/metrics/IP-02/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-02-NEG-004
+    scenario_id: IP-02
+    planned_artifact: data/scenarios/metrics/IP-02/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-03-RMQ-001
+    scenario_id: IP-03
+    planned_artifact: data/scenarios/metrics/IP-03/rabbitmq.json
+    generated: false
+  - id: EVD-IP-03-RMQ-002
+    scenario_id: IP-03
+    planned_artifact: data/scenarios/metrics/IP-03/rabbitmq.json
+    generated: false
+  - id: EVD-IP-03-RMQ-003
+    scenario_id: IP-03
+    planned_artifact: data/scenarios/metrics/IP-03/rabbitmq.json
+    generated: false
+  - id: EVD-IP-03-RMQ-004
+    scenario_id: IP-03
+    planned_artifact: data/scenarios/metrics/IP-03/rabbitmq.json
+    generated: false
+  - id: EVD-IP-03-MET-001
+    scenario_id: IP-03
+    planned_artifact: data/scenarios/metrics/IP-03/
+    generated: false
+  - id: EVD-IP-03-HLT-001
+    scenario_id: IP-03
+    planned_artifact: data/scenarios/health/IP-03/
+    generated: false
+  - id: EVD-IP-03-NEG-001
+    scenario_id: IP-03
+    planned_artifact: data/scenarios/metrics/IP-03/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-03-NEG-002
+    scenario_id: IP-03
+    planned_artifact: data/scenarios/metrics/IP-03/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-03-NEG-003
+    scenario_id: IP-03
+    planned_artifact: data/scenarios/metrics/IP-03/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-03-NEG-004
+    scenario_id: IP-03
+    planned_artifact: data/scenarios/metrics/IP-03/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-04-LOG-001
+    scenario_id: IP-04
+    planned_artifact: data/scenarios/logs/IP-04/
+    generated: false
+  - id: EVD-IP-04-LOG-002
+    scenario_id: IP-04
+    planned_artifact: data/scenarios/logs/IP-04/
+    generated: false
+  - id: EVD-IP-04-DEP-001
+    scenario_id: IP-04
+    planned_artifact: data/scenarios/deployments/IP-04/
+    generated: false
+  - id: EVD-IP-04-MET-001
+    scenario_id: IP-04
+    planned_artifact: data/scenarios/metrics/IP-04/
+    generated: false
+  - id: EVD-IP-04-MET-002
+    scenario_id: IP-04
+    planned_artifact: data/scenarios/metrics/IP-04/
+    generated: false
+  - id: EVD-IP-04-RMQ-001
+    scenario_id: IP-04
+    planned_artifact: data/scenarios/metrics/IP-04/rabbitmq.json
+    generated: false
+  - id: EVD-IP-04-NEG-001
+    scenario_id: IP-04
+    planned_artifact: data/scenarios/metrics/IP-04/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-04-NEG-002
+    scenario_id: IP-04
+    planned_artifact: data/scenarios/metrics/IP-04/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-04-NEG-003
+    scenario_id: IP-04
+    planned_artifact: data/scenarios/metrics/IP-04/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-05-HLT-001
+    scenario_id: IP-05
+    planned_artifact: data/scenarios/health/IP-05/
+    generated: false
+  - id: EVD-IP-05-MET-001
+    scenario_id: IP-05
+    planned_artifact: data/scenarios/metrics/IP-05/
+    generated: false
+  - id: EVD-IP-05-MET-002
+    scenario_id: IP-05
+    planned_artifact: data/scenarios/metrics/IP-05/
+    generated: false
+  - id: EVD-IP-05-LOG-001
+    scenario_id: IP-05
+    planned_artifact: data/scenarios/logs/IP-05/
+    generated: false
+  - id: EVD-IP-05-DEP-001
+    scenario_id: IP-05
+    planned_artifact: data/scenarios/deployments/IP-05/
+    generated: false
+  - id: EVD-IP-05-NEG-001
+    scenario_id: IP-05
+    planned_artifact: data/scenarios/metrics/IP-05/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-05-NEG-002
+    scenario_id: IP-05
+    planned_artifact: data/scenarios/metrics/IP-05/  # negative: same bundles, opposing series
+    generated: false
+  - id: EVD-IP-05-NEG-003
+    scenario_id: IP-05
+    planned_artifact: data/scenarios/metrics/IP-05/  # negative: same bundles, opposing series
+    generated: false

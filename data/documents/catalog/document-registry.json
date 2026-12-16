@@ -1,0 +1,388 @@
+{
+  "status": "approved",
+  "updated": "2026-12-16",
+  "rag_root": "data/documents",
+  "exclude_from_rag": [
+    "data/scenarios"
+  ],
+  "documents": [
+    {
+      "document_id": "ARC-DB-001",
+      "path": "data/documents/architecture/ARC-DB-001-databases.md",
+      "document_type": "architecture",
+      "informed_by": [
+        "SRC-PG-001",
+        "SRC-PG-003",
+        "SRC-SQLA-001"
+      ]
+    },
+    {
+      "document_id": "ARC-EXT-001",
+      "path": "data/documents/architecture/ARC-EXT-001-providers.md",
+      "document_type": "architecture",
+      "informed_by": [
+        "SRC-STRIPE-001",
+        "SRC-STRIPE-002",
+        "SRC-STRIPE-003",
+        "SRC-OWASP-003",
+        "SRC-PM-004"
+      ]
+    },
+    {
+      "document_id": "ARC-IP-MAP-001",
+      "path": "data/documents/architecture/ARC-IP-MAP-001-scenario-evidence-design.md",
+      "document_type": "architecture",
+      "informed_by": [
+        "SRC-SRE-007",
+        "SRC-PG-003",
+        "SRC-RMQ-005",
+        "SRC-STRIPE-001"
+      ]
+    },
+    {
+      "document_id": "ARC-NOT-001",
+      "path": "data/documents/architecture/ARC-NOT-001-notification-service.md",
+      "document_type": "architecture",
+      "informed_by": [
+        "SRC-OWASP-001",
+        "SRC-OWASP-004",
+        "SRC-PM-004",
+        "SRC-PM-005",
+        "SRC-RMQ-002",
+        "SRC-RMQ-004"
+      ]
+    },
+    {
+      "document_id": "ARC-OBS-001",
+      "path": "data/documents/architecture/ARC-OBS-001-observability.md",
+      "document_type": "architecture",
+      "informed_by": [
+        "SRC-SRE-004",
+        "SRC-PROM-001",
+        "SRC-PROM-002",
+        "SRC-PROM-003",
+        "SRC-OWASP-004",
+        "SRC-PM-002"
+      ]
+    },
+    {
+      "document_id": "ARC-ORD-001",
+      "path": "data/documents/architecture/ARC-ORD-001-order-service.md",
+      "document_type": "architecture",
+      "informed_by": [
+        "SRC-RMQ-001",
+        "SRC-RMQ-002",
+        "SRC-PROM-001"
+      ]
+    },
+    {
+      "document_id": "ARC-PAY-001",
+      "path": "data/documents/architecture/ARC-PAY-001-payment-service.md",
+      "document_type": "architecture",
+      "informed_by": [
+        "SRC-SQLA-001",
+        "SRC-PG-001",
+        "SRC-PG-003",
+        "SRC-STRIPE-001",
+        "SRC-STRIPE-002",
+        "SRC-PM-001",
+        "SRC-PM-002"
+      ]
+    },
+    {
+      "document_id": "ARC-Q-001",
+      "path": "data/documents/architecture/ARC-Q-001-rabbitmq.md",
+      "document_type": "architecture",
+      "informed_by": [
+        "SRC-RMQ-001",
+        "SRC-RMQ-002",
+        "SRC-RMQ-003",
+        "SRC-RMQ-004",
+        "SRC-RMQ-005"
+      ]
+    },
+    {
+      "document_id": "ARC-SYS-001",
+      "path": "data/documents/architecture/ARC-SYS-001-system-overview.md",
+      "document_type": "architecture",
+      "informed_by": [
+        "SRC-SRE-004",
+        "SRC-PG-001",
+        "SRC-RMQ-001",
+        "SRC-PROM-001",
+        "SRC-STRIPE-001",
+        "SRC-OWASP-001"
+      ]
+    },
+    {
+      "document_id": "CO-CFG-001",
+      "path": "data/documents/company/CO-CFG-001-configuration-reference.md",
+      "document_type": "company",
+      "informed_by": [
+        "SRC-SQLA-001",
+        "SRC-PG-001",
+        "SRC-RMQ-002",
+        "SRC-STRIPE-002"
+      ]
+    },
+    {
+      "document_id": "CO-DEP-001",
+      "path": "data/documents/company/CO-DEP-001-dependencies.md",
+      "document_type": "company",
+      "informed_by": [
+        "SRC-SRE-004"
+      ]
+    },
+    {
+      "document_id": "CO-INV-001",
+      "path": "data/documents/company/CO-INV-001-service-inventory.md",
+      "document_type": "company",
+      "informed_by": []
+    },
+    {
+      "document_id": "CO-OVERVIEW-001",
+      "path": "data/documents/company/CO-OVERVIEW-001-shopsphere-overview.md",
+      "document_type": "company",
+      "informed_by": [
+        "SRC-SRE-004",
+        "SRC-SRE-005"
+      ]
+    },
+    {
+      "document_id": "DEP-001",
+      "path": "data/documents/deployment/DEP-001-architecture.md",
+      "document_type": "deployment",
+      "informed_by": []
+    },
+    {
+      "document_id": "DEP-002",
+      "path": "data/documents/deployment/DEP-002-release.md",
+      "document_type": "deployment",
+      "informed_by": [
+        "SRC-PM-004"
+      ]
+    },
+    {
+      "document_id": "DEP-003",
+      "path": "data/documents/deployment/DEP-003-health.md",
+      "document_type": "deployment",
+      "informed_by": [
+        "SRC-PM-002"
+      ]
+    },
+    {
+      "document_id": "DEP-004",
+      "path": "data/documents/deployment/DEP-004-rollback.md",
+      "document_type": "deployment",
+      "informed_by": []
+    },
+    {
+      "document_id": "DEP-005",
+      "path": "data/documents/deployment/DEP-005-environments.md",
+      "document_type": "deployment",
+      "informed_by": []
+    },
+    {
+      "document_id": "POL-ESC-001",
+      "path": "data/documents/policies/POL-ESC-001-escalation.md",
+      "document_type": "policy",
+      "informed_by": [
+        "SRC-SRE-003"
+      ]
+    },
+    {
+      "document_id": "POL-EVD-001",
+      "path": "data/documents/policies/POL-EVD-001-evidence.md",
+      "document_type": "policy",
+      "informed_by": [
+        "SRC-SRE-007",
+        "SRC-OWASP-004"
+      ]
+    },
+    {
+      "document_id": "POL-IR-001",
+      "path": "data/documents/policies/POL-IR-001-incident-response.md",
+      "document_type": "policy",
+      "informed_by": [
+        "SRC-SRE-003",
+        "SRC-SRE-001"
+      ]
+    },
+    {
+      "document_id": "POL-LOG-001",
+      "path": "data/documents/policies/POL-LOG-001-logging-monitoring.md",
+      "document_type": "policy",
+      "informed_by": [
+        "SRC-SRE-004",
+        "SRC-PROM-001",
+        "SRC-PROM-002",
+        "SRC-OWASP-004"
+      ]
+    },
+    {
+      "document_id": "POL-SAFE-001",
+      "path": "data/documents/policies/POL-SAFE-001-safe-troubleshooting.md",
+      "document_type": "policy",
+      "informed_by": [
+        "SRC-SRE-003"
+      ]
+    },
+    {
+      "document_id": "POL-SEC-001",
+      "path": "data/documents/policies/POL-SEC-001-credentials.md",
+      "document_type": "policy",
+      "informed_by": [
+        "SRC-OWASP-001",
+        "SRC-OWASP-002",
+        "SRC-PM-004",
+        "SRC-PM-005"
+      ]
+    },
+    {
+      "document_id": "POL-SEV-001",
+      "path": "data/documents/policies/POL-SEV-001-severity.md",
+      "document_type": "policy",
+      "informed_by": [
+        "SRC-SRE-005"
+      ]
+    },
+    {
+      "document_id": "PM-PLT-2024-09-30",
+      "path": "data/documents/postmortems/general/PM-PLT-2024-09-30.md",
+      "document_type": "postmortem",
+      "informed_by": [
+        "SRC-SRE-007",
+        "SRC-PM-007",
+        "SRC-SRE-001"
+      ]
+    },
+    {
+      "document_id": "PM-NOT-2024-08-12",
+      "path": "data/documents/postmortems/notification/PM-NOT-2024-08-12.md",
+      "document_type": "postmortem",
+      "informed_by": [
+        "SRC-OWASP-003"
+      ]
+    },
+    {
+      "document_id": "PM-NOT-2025-04-18",
+      "path": "data/documents/postmortems/notification/PM-NOT-2025-04-18.md",
+      "document_type": "postmortem",
+      "informed_by": [
+        "SRC-RMQ-002"
+      ]
+    },
+    {
+      "document_id": "PM-ORD-2025-01-09",
+      "path": "data/documents/postmortems/order/PM-ORD-2025-01-09.md",
+      "document_type": "postmortem",
+      "informed_by": [
+        "SRC-RMQ-001"
+      ]
+    },
+    {
+      "document_id": "PM-PAY-2024-06-18",
+      "path": "data/documents/postmortems/payment/PM-PAY-2024-06-18.md",
+      "document_type": "postmortem",
+      "informed_by": [
+        "SRC-SRE-001"
+      ]
+    },
+    {
+      "document_id": "PM-PAY-2025-03-02",
+      "path": "data/documents/postmortems/payment/PM-PAY-2025-03-02.md",
+      "document_type": "postmortem",
+      "informed_by": [
+        "SRC-STRIPE-001",
+        "SRC-STRIPE-002"
+      ]
+    },
+    {
+      "document_id": "RUN-GEN-001",
+      "path": "data/documents/runbooks/general/RUN-GEN-001-incident-investigation.md",
+      "document_type": "runbook",
+      "informed_by": [
+        "SRC-SRE-003",
+        "SRC-SRE-004",
+        "SRC-SRE-007"
+      ]
+    },
+    {
+      "document_id": "RUN-GEN-002",
+      "path": "data/documents/runbooks/general/RUN-GEN-002-insufficient-evidence.md",
+      "document_type": "runbook",
+      "informed_by": [
+        "SRC-SRE-007",
+        "SRC-PM-001",
+        "SRC-PM-002",
+        "SRC-PM-007"
+      ]
+    },
+    {
+      "document_id": "RUN-NOT-001",
+      "path": "data/documents/runbooks/notification/RUN-NOT-001-authentication.md",
+      "document_type": "runbook",
+      "informed_by": [
+        "SRC-OWASP-001",
+        "SRC-OWASP-003",
+        "SRC-OWASP-004",
+        "SRC-PM-004",
+        "SRC-PM-005"
+      ]
+    },
+    {
+      "document_id": "RUN-ORD-001",
+      "path": "data/documents/runbooks/order/RUN-ORD-001-queue-backlog.md",
+      "document_type": "runbook",
+      "informed_by": [
+        "SRC-RMQ-001",
+        "SRC-RMQ-002",
+        "SRC-RMQ-003",
+        "SRC-RMQ-004",
+        "SRC-RMQ-005",
+        "SRC-PROM-001"
+      ]
+    },
+    {
+      "document_id": "RUN-ORD-002",
+      "path": "data/documents/runbooks/order/RUN-ORD-002-consumers.md",
+      "document_type": "runbook",
+      "informed_by": [
+        "SRC-RMQ-002",
+        "SRC-PROM-001"
+      ]
+    },
+    {
+      "document_id": "RUN-PAY-001",
+      "path": "data/documents/runbooks/payment/RUN-PAY-001-connection-pool.md",
+      "document_type": "runbook",
+      "informed_by": [
+        "SRC-PG-001",
+        "SRC-PG-003",
+        "SRC-SQLA-001",
+        "SRC-PM-001",
+        "SRC-PM-002"
+      ]
+    },
+    {
+      "document_id": "RUN-PAY-002",
+      "path": "data/documents/runbooks/payment/RUN-PAY-002-provider-latency.md",
+      "document_type": "runbook",
+      "informed_by": [
+        "SRC-STRIPE-001",
+        "SRC-STRIPE-002",
+        "SRC-STRIPE-003",
+        "SRC-PM-003",
+        "SRC-SRE-004"
+      ]
+    },
+    {
+      "document_id": "RUN-PAY-003",
+      "path": "data/documents/runbooks/payment/RUN-PAY-003-payment-failures.md",
+      "document_type": "runbook",
+      "informed_by": [
+        "SRC-SRE-004"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "phase": "D",
+  "seed": "shopsphere-stage6",
+  "gt_id_count": 82,
+  "planned_id_count": 82,
+  "manifest_id_count": 82,
+  "findings_ok": 82,
+  "findings_total": 82,
+  "gt_duplicates": [],
+  "manifest_duplicates": [],
+  "missing_vs_gt": [],
+  "extra_vs_gt": [],
+  "planned_vs_gt_mismatch": [],
+  "failed_observations": [],
+  "missing_files": [],
+  "windows": {
+    "IP-01-A": [
+      "2026-11-04T14:02:00Z",
+      "2026-11-04T14:47:00Z"
+    ],
+    "IP-01-B": [
+      "2026-09-18T09:10:00Z",
+      "2026-09-18T09:41:00Z"
+    ],
+    "IP-01-C": [
+      "2026-10-02T19:00:00Z",
+      "2026-10-02T19:35:00Z"
+    ],
+    "IP-01-D": [
+      "2026-08-21T11:15:00Z",
+      "2026-08-21T12:10:00Z"
+    ],
+    "IP-01-E": [
+      "2026-07-11T03:00:00Z",
+      "2026-07-11T06:30:00Z"
+    ],
+    "IP-02": [
+      "2026-06-08T16:20:00Z",
+      "2026-06-08T17:05:00Z"
+    ],
+    "IP-03": [
+      "2026-05-14T08:00:00Z",
+      "2026-05-14T10:20:00Z"
+    ],
+    "IP-04": [
+      "2026-04-03T21:30:00Z",
+      "2026-04-03T22:50:00Z"
+    ],
+    "IP-05": [
+      "2026-03-19T13:00:00Z",
+      "2026-03-19T14:30:00Z"
+    ]
+  },
+  "errors": [],
+  "warnings": [
+    "planned-telemetry.yaml still lists generated: false (catalog plan, not a telemetry file defect)"
+  ],
+  "leaks": [],
+  "forbidden_infra_files": [],
+  "rag_docs_hits": [],
+  "pool_ip01_a": {
+    "snapshot_backends": 52,
+    "usable_slots": 97,
+    "by_application_name": {
+      "pay-1": 30,
+      "pay-2": 8,
+      "pay-3": 7,
+      "pay-4": 7
+    },
+    "pay-1_backends_eq_30": true,
+    "cluster_below_usable": true
+  },
+  "ip05": {
+    "no_stable_pool_30": true,
+    "provider_series_has_gap": true,
+    "mixed_logs": true,
+    "expected_outcome": "inconclusive"
+  },
+  "ip01_b_active_unique": [
+    28,
+    70
+  ],
+  "ip01_d_iit_last": 22,
+  "ip03_last_unacked": 60,
+  "ip03_last_prefetch": 20,
+  "ip03_last_consumers": 3,
+  "registry_excludes_scenarios": true,
+  "verdict": "PASS"
+}

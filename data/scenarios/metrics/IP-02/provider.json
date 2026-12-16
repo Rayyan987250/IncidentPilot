@@ -1,0 +1,14 @@
+{
+  "charges": [
+    {
+      "ts": "2026-06-08T17:00:00Z",
+      "method": "GET",
+      "path": "/v1/charges/orb_91ff",
+      "idempotency_key": "8f3c1a2e-6b44-4d11-9c0a-00aa11bb22cc",
+      "payment_id": "pay_7k91",
+      "http_status": 200,
+      "provider_status": "captured",
+      "amount_cents": 2499
+    }
+  ]
+}

@@ -1,0 +1,1684 @@
+# TYPE shopsphere_pg_stat_activity gauge
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745600000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745600000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745600000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745615000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745615000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745615000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745630000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745630000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745630000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745645000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745645000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745645000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745660000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745660000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745660000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745675000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745675000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745675000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745690000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745690000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745690000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745705000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745705000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745705000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745720000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745720000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745720000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745735000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745735000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745735000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745750000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745750000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745750000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745765000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745765000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745765000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745780000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745780000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745780000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745795000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745795000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745795000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745810000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745810000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745810000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745825000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745825000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745825000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745840000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745840000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745840000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745855000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745855000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745855000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745870000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745870000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745870000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745885000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745885000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745885000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745900000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745900000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745900000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745915000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745915000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745915000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745930000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745930000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745930000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745945000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745945000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745945000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745960000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745960000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745960000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745975000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745975000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745975000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778745990000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778745990000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778745990000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746005000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746005000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746005000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746020000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746020000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746020000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746035000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746035000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746035000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746050000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746050000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746050000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746065000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746065000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746065000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746080000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746080000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746080000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746095000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746095000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746095000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746110000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746110000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746110000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746125000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746125000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746125000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746140000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746140000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746140000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746155000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746155000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746155000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746170000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746170000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746170000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746185000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746185000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746185000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746200000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746200000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746200000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746215000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746215000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746215000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746230000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746230000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746230000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746245000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746245000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746245000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746260000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746260000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746260000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746275000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746275000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746275000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746290000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746290000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746290000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746305000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746305000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746305000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746320000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746320000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746320000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746335000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746335000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746335000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746350000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746350000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746350000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746365000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746365000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746365000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746380000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746380000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746380000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746395000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746395000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746395000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746410000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746410000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746410000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746425000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746425000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746425000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746440000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746440000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746440000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746455000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746455000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746455000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746470000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746470000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746470000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746485000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746485000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746485000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746500000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746500000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746500000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746515000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746515000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746515000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746530000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746530000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746530000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746545000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746545000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746545000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746560000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746560000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746560000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746575000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746575000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746575000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746590000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746590000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746590000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746605000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746605000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746605000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746620000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746620000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746620000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746635000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746635000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746635000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746650000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746650000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746650000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746665000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746665000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746665000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746680000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746680000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746680000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746695000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746695000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746695000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746710000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746710000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746710000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746725000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746725000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746725000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746740000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746740000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746740000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746755000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746755000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746755000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746770000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746770000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746770000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746785000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746785000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746785000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746800000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746800000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746800000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746815000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746815000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746815000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746830000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746830000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746830000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746845000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746845000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746845000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746860000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746860000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746860000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746875000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746875000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746875000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746890000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746890000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746890000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746905000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746905000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746905000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746920000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746920000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746920000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746935000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746935000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746935000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746950000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746950000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746950000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746965000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746965000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746965000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746980000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746980000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746980000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778746995000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778746995000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778746995000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747010000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747010000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747010000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747025000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747025000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747025000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747040000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747040000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747040000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747055000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747055000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747055000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747070000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747070000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747070000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747085000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747085000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747085000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747100000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747100000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747100000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747115000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747115000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747115000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747130000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747130000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747130000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747145000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747145000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747145000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747160000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747160000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747160000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747175000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747175000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747175000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747190000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747190000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747190000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747205000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747205000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747205000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747220000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747220000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747220000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747235000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747235000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747235000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747250000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747250000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747250000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747265000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747265000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747265000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747280000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747280000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747280000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747295000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747295000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747295000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747310000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747310000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747310000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747325000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747325000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747325000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747340000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747340000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747340000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747355000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747355000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747355000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747370000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747370000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747370000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747385000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747385000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747385000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747400000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747400000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747400000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747415000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747415000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747415000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747430000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747430000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747430000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747445000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747445000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747445000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747460000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747460000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747460000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747475000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747475000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747475000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747490000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747490000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747490000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747505000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747505000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747505000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747520000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747520000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747520000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747535000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747535000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747535000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747550000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747550000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747550000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747565000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747565000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747565000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747580000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747580000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747580000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747595000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747595000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747595000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747610000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747610000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747610000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747625000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747625000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747625000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747640000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747640000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747640000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747655000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747655000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747655000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747670000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747670000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747670000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747685000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747685000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747685000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747700000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747700000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747700000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747715000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747715000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747715000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747730000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747730000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747730000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747745000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747745000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747745000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747760000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747760000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747760000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747775000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747775000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747775000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747790000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747790000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747790000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747805000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747805000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747805000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747820000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747820000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747820000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747835000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747835000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747835000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747850000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747850000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747850000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747865000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747865000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747865000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747880000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747880000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747880000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747895000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747895000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747895000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747910000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747910000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747910000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747925000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747925000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747925000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747940000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747940000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747940000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747955000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747955000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747955000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747970000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747970000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747970000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778747985000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778747985000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778747985000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748000000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748000000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748000000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748015000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748015000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748015000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748030000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748030000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748030000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748045000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748045000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748045000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748060000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748060000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748060000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748075000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748075000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748075000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748090000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748090000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748090000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748105000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748105000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748105000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748120000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748120000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748120000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748135000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748135000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748135000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748150000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748150000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748150000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748165000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748165000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748165000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748180000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748180000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748180000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748195000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748195000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748195000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748210000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748210000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748210000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748225000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748225000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748225000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748240000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748240000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748240000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748255000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748255000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748255000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748270000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748270000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748270000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748285000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748285000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748285000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748300000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748300000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748300000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748315000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748315000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748315000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748330000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748330000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748330000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748345000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748345000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748345000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748360000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748360000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748360000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748375000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748375000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748375000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748390000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748390000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748390000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748405000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748405000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748405000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748420000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748420000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748420000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748435000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748435000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748435000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748450000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748450000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748450000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748465000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748465000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748465000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748480000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748480000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748480000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748495000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748495000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748495000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748510000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748510000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748510000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748525000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748525000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748525000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748540000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748540000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748540000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748555000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748555000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748555000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748570000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748570000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748570000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748585000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748585000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748585000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748600000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748600000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748600000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748615000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748615000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748615000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748630000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748630000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748630000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748645000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748645000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748645000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748660000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748660000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748660000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748675000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748675000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748675000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748690000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748690000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748690000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748705000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748705000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748705000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748720000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748720000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748720000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748735000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748735000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748735000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748750000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748750000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748750000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748765000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748765000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748765000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748780000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748780000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748780000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748795000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748795000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748795000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748810000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748810000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748810000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748825000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748825000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748825000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748840000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748840000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748840000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748855000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748855000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748855000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748870000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748870000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748870000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748885000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748885000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748885000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748900000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748900000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748900000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748915000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748915000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748915000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748930000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748930000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748930000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748945000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748945000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748945000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748960000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748960000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748960000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748975000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748975000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748975000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778748990000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778748990000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778748990000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749005000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749005000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749005000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749020000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749020000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749020000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749035000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749035000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749035000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749050000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749050000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749050000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749065000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749065000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749065000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749080000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749080000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749080000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749095000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749095000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749095000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749110000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749110000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749110000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749125000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749125000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749125000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749140000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749140000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749140000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749155000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749155000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749155000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749170000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749170000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749170000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749185000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749185000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749185000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749200000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749200000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749200000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749215000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749215000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749215000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749230000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749230000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749230000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749245000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749245000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749245000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749260000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749260000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749260000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749275000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749275000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749275000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749290000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749290000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749290000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749305000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749305000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749305000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749320000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749320000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749320000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749335000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749335000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749335000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749350000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749350000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749350000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749365000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749365000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749365000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749380000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749380000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749380000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749395000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749395000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749395000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749410000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749410000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749410000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749425000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749425000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749425000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749440000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749440000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749440000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749455000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749455000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749455000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749470000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749470000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749470000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749485000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749485000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749485000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749500000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749500000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749500000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749515000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749515000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749515000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749530000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749530000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749530000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749545000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749545000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749545000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749560000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749560000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749560000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749575000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749575000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749575000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749590000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749590000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749590000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749605000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749605000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749605000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749620000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749620000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749620000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749635000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749635000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749635000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749650000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749650000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749650000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749665000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749665000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749665000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749680000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749680000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749680000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749695000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749695000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749695000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749710000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749710000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749710000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749725000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749725000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749725000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749740000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749740000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749740000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749755000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749755000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749755000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749770000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749770000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749770000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749785000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749785000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749785000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749800000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749800000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749800000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749815000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749815000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749815000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749830000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749830000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749830000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749845000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749845000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749845000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749860000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749860000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749860000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749875000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749875000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749875000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749890000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749890000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749890000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749905000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749905000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749905000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749920000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749920000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749920000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749935000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749935000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749935000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749950000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749950000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749950000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749965000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749965000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749965000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749980000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749980000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749980000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778749995000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778749995000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778749995000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750010000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750010000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750010000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750025000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750025000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750025000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750040000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750040000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750040000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750055000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750055000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750055000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750070000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750070000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750070000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750085000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750085000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750085000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750100000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750100000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750100000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750115000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750115000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750115000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750130000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750130000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750130000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750145000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750145000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750145000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750160000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750160000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750160000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750175000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750175000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750175000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750190000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750190000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750190000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750205000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750205000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750205000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750220000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750220000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750220000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750235000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750235000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750235000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750250000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750250000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750250000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750265000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750265000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750265000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750280000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750280000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750280000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750295000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750295000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750295000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750310000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750310000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750310000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750325000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750325000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750325000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750340000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750340000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750340000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750355000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750355000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750355000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750370000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750370000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750370000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750385000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750385000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750385000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750400000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750400000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750400000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750415000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750415000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750415000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750430000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750430000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750430000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750445000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750445000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750445000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750460000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750460000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750460000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750475000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750475000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750475000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750490000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750490000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750490000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750505000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750505000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750505000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750520000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750520000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750520000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750535000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750535000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750535000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750550000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750550000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750550000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750565000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750565000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750565000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750580000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750580000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750580000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750595000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750595000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750595000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750610000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750610000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750610000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750625000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750625000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750625000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750640000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750640000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750640000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750655000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750655000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750655000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750670000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750670000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750670000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750685000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750685000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750685000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750700000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750700000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750700000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750715000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750715000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750715000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750730000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750730000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750730000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750745000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750745000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750745000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750760000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750760000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750760000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750775000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750775000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750775000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750790000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750790000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750790000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750805000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750805000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750805000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750820000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750820000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750820000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750835000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750835000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750835000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750850000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750850000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750850000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750865000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750865000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750865000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750880000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750880000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750880000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750895000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750895000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750895000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750910000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750910000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750910000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750925000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750925000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750925000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750940000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750940000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750940000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750955000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750955000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750955000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750970000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750970000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750970000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778750985000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778750985000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778750985000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751000000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751000000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751000000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751015000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751015000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751015000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751030000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751030000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751030000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751045000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751045000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751045000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751060000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751060000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751060000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751075000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751075000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751075000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751090000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751090000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751090000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751105000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751105000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751105000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751120000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751120000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751120000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751135000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751135000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751135000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751150000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751150000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751150000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751165000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751165000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751165000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751180000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751180000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751180000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751195000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751195000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751195000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751210000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751210000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751210000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751225000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751225000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751225000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751240000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751240000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751240000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751255000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751255000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751255000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751270000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751270000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751270000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751285000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751285000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751285000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751300000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751300000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751300000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751315000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751315000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751315000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751330000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751330000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751330000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751345000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751345000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751345000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751360000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751360000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751360000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751375000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751375000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751375000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751390000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751390000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751390000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751405000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751405000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751405000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751420000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751420000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751420000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751435000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751435000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751435000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751450000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751450000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751450000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751465000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751465000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751465000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751480000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751480000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751480000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751495000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751495000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751495000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751510000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751510000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751510000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751525000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751525000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751525000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751540000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751540000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751540000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751555000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751555000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751555000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751570000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751570000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751570000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751585000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751585000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751585000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751600000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751600000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751600000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751615000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751615000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751615000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751630000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751630000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751630000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751645000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751645000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751645000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751660000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751660000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751660000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751675000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751675000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751675000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751690000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751690000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751690000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751705000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751705000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751705000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751720000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751720000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751720000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751735000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751735000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751735000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751750000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751750000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751750000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751765000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751765000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751765000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751780000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751780000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751780000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751795000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751795000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751795000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751810000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751810000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751810000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751825000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751825000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751825000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751840000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751840000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751840000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751855000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751855000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751855000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751870000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751870000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751870000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751885000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751885000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751885000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751900000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751900000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751900000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751915000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751915000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751915000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751930000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751930000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751930000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751945000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751945000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751945000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751960000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751960000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751960000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751975000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751975000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751975000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778751990000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778751990000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778751990000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752005000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752005000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752005000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752020000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752020000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752020000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752035000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752035000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752035000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752050000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752050000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752050000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752065000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752065000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752065000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752080000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752080000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752080000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752095000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752095000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752095000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752110000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752110000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752110000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752125000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752125000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752125000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752140000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752140000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752140000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752155000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752155000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752155000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752170000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752170000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752170000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752185000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752185000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752185000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752200000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752200000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752200000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752215000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752215000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752215000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752230000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752230000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752230000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752245000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752245000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752245000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752260000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752260000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752260000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752275000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752275000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752275000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752290000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752290000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752290000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752305000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752305000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752305000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752320000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752320000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752320000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752335000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752335000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752335000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752350000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752350000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752350000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752365000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752365000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752365000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752380000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752380000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752380000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752395000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752395000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752395000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752410000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752410000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752410000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752425000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752425000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752425000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752440000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752440000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752440000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752455000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752455000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752455000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752470000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752470000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752470000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752485000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752485000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752485000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752500000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752500000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752500000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752515000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752515000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752515000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752530000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752530000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752530000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752545000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752545000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752545000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752560000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752560000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752560000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752575000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752575000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752575000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752590000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752590000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752590000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752605000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752605000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752605000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752620000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752620000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752620000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752635000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752635000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752635000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752650000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752650000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752650000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752665000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752665000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752665000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752680000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752680000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752680000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752695000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752695000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752695000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752710000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752710000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752710000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752725000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752725000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752725000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752740000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752740000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752740000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752755000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752755000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752755000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752770000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752770000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752770000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752785000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752785000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752785000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752800000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752800000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752800000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752815000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752815000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752815000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752830000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752830000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752830000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752845000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752845000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752845000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752860000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752860000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752860000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752875000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752875000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752875000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752890000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752890000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752890000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752905000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752905000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752905000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752920000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752920000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752920000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752935000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752935000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752935000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752950000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752950000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752950000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752965000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752965000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752965000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752980000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752980000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752980000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778752995000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778752995000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778752995000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753010000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753010000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753010000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753025000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753025000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753025000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753040000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753040000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753040000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753055000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753055000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753055000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753070000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753070000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753070000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753085000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753085000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753085000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753100000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753100000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753100000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753115000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753115000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753115000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753130000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753130000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753130000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753145000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753145000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753145000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753160000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753160000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753160000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753175000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753175000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753175000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753190000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753190000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753190000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753205000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753205000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753205000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753220000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753220000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753220000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753235000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753235000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753235000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753250000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753250000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753250000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753265000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753265000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753265000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753280000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753280000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753280000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753295000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753295000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753295000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753310000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753310000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753310000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753325000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753325000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753325000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753340000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753340000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753340000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753355000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753355000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753355000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753370000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753370000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753370000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753385000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753385000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753385000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753400000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753400000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753400000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753415000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753415000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753415000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753430000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753430000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753430000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753445000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753445000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753445000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753460000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753460000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753460000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753475000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753475000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753475000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753490000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753490000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753490000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753505000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753505000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753505000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753520000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753520000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753520000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753535000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753535000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753535000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753550000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753550000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753550000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753565000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753565000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753565000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753580000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753580000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753580000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753595000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753595000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753595000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753610000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753610000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753610000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753625000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753625000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753625000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753640000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753640000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753640000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753655000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753655000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753655000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753670000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753670000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753670000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753685000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753685000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753685000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753700000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753700000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753700000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753715000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753715000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753715000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753730000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753730000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753730000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753745000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753745000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753745000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753760000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753760000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753760000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753775000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753775000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753775000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753790000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753790000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753790000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753805000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753805000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753805000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753820000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753820000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753820000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753835000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753835000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753835000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753850000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753850000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753850000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753865000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753865000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753865000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753880000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753880000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753880000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753895000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753895000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753895000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753910000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753910000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753910000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753925000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753925000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753925000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753940000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753940000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753940000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753955000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753955000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753955000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753970000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753970000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753970000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778753985000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778753985000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778753985000
+shopsphere_pg_stat_activity{datname="payments",state="idle"} 24 1778754000000
+shopsphere_pg_stat_activity{datname="payments",state="active"} 6 1778754000000
+shopsphere_pg_stat_activity{datname="payments",state="idle in transaction"} 0 1778754000000

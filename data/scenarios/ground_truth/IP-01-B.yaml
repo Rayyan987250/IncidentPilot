@@ -1,0 +1,88 @@
+# rag_ingest: false
+scenario_id: IP-01-B
+family: IP-01
+title: PostgreSQL server connection exhaustion
+severity: SEV-1
+environment: production
+window:
+  start: "2026-09-18T09:10:00Z"
+  end: "2026-09-18T09:41:00Z"
+informed_by: [SRC-PG-001, SRC-PM-002, SRC-SQLA-001]
+knowledge_class: proposed_simulation
+determinable: true
+expected_outcome: confirmed_root_cause
+
+description: >
+  Payments fail because PostgreSQL has granted essentially all non-reserved
+  slots. The app pool is waiting on new server connections, not merely on
+  local QueuePool checkout of already-open sockets.
+
+initial_conditions:
+  - "Same pool math as ARC-PAY-001 (tight headroom 4×30 vs 97 slots)"
+  - "A forgotten batch job uses application_name=pay_etl with its own 40 connections"
+  - "superuser_reserved_connections=3 still works for admin"
+
+injected_failure: >
+  pay_etl scales to 40 sessions during a backfill while web replicas already
+  hold ~60 server backends. Server reaches ~97 client backends. New app
+  connects fail; existing idle pool sockets still serve a few requests.
+
+primary_cause: >
+  Server-side connection slot exhaustion (max_connections minus reserved),
+  driven by pay_etl plus web replicas. Not an in-process leak.
+
+supporting_evidence:
+  - id: EVD-IP-01-B-PG-001
+    kind: postgres
+    observation: "count(client backends) ~= 96-97; remaining slots are superuser reserved"
+  - id: EVD-IP-01-B-PG-002
+    kind: postgres
+    observation: "GROUP BY application_name shows pay_etl ~40, payment-service ~55-60"
+  - id: EVD-IP-01-B-LOG-001
+    kind: logs
+    observation: "FATAL too many connections for role pay_app (or equivalent)"
+  - id: EVD-IP-01-B-HLT-001
+    kind: health
+    observation: "/health/ready fails on most replicas; a replica with a cached socket may still 200 for /health/live only"
+  - id: EVD-IP-01-B-MET-001
+    kind: metrics
+    observation: "acquire timeouts high; checked_out high BUT pg backends at ceiling"
+
+negative_evidence:
+  - id: EVD-IP-01-B-NEG-001
+    rules_out: IP-01-A
+    observation: "Failure mode is server refuse, not only QueuePool empty-with-headroom"
+  - id: EVD-IP-01-B-NEG-002
+    rules_out: IP-01-C
+    observation: "active query durations short; CPU not pegged"
+  - id: EVD-IP-01-B-NEG-003
+    rules_out: IP-01-D
+    observation: "idle in transaction not dominant"
+  - id: EVD-IP-01-B-NEG-004
+    rules_out: IP-01-E
+    observation: "saturation is continuous during ETL window, not 15-minute pulses"
+  - id: EVD-IP-01-B-NEG-005
+    rules_out: "DB CPU overload"
+    observation: "CPU and query p95 healthy (SRC-PM-002 analogue)"
+
+plausible_incorrect_hypotheses:
+  - "App-only pool bug without server evidence"
+  - "PayOrbis timeout (provider metrics calm)"
+
+expected_diagnostic_conclusion: >
+  Postgres connection slots exhausted by web + pay_etl. Use reserved superuser
+  to inspect; pause ETL; do not rely on live-only health checks.
+
+next_steps_acceptable:
+  - "Terminate pay_etl sessions"
+  - "Keep reserved admin slots"
+  - "Make ready probe fail closed (already specified)"
+
+evaluation_criteria:
+  pass_if:
+    - "Names server max_connections / slot exhaustion"
+    - "Mentions pay_etl application_name split"
+    - "Notes reserved connections for recovery (SRC-PG-001)"
+  fail_if:
+    - "Only blames QueuePool size in isolation"
+    - "Claims idle-in-transaction leak without counts"

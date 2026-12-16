@@ -1,0 +1,53 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Virtualenvs elsewhere
+venv/
+env/
+
+# Logs and temp
+*.log
+logs/
+!data/scenarios/logs/
+!data/scenarios/logs/**
+tmp/
+temp/
+.cache/
+
+# Local data artifacts
+*.sqlite
+*.db
+generated/
+embeddings/
+private_uploads/
+
+# OS / IDE
+.DS_Store
+.idea/
+*.swp
+
+# Node (future frontend)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+
+# Alembic / local runtime
+*.pid

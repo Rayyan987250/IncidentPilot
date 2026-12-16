@@ -1,0 +1,74 @@
+# rag_ingest: false
+scenario_id: IP-01-E
+family: IP-01
+title: Synchronized connection-pool recycling
+severity: SEV-2
+environment: production
+window:
+  start: "2026-07-11T03:00:00Z"
+  end: "2026-07-11T06:30:00Z"
+informed_by: [SRC-PM-001, SRC-SQLA-001]
+knowledge_class: proposed_simulation
+determinable: true
+expected_outcome: confirmed_root_cause
+
+description: >
+  Approved architecture includes pool_recycle=900s WITH ±90s jitter
+  (ARC-PAY-001). This incident is a bad config deploy that sets
+  POOL_RECYCLE_JITTER_SECONDS=0. Backends recycle in lockstep every 15
+  minutes (Clerk analogue SRC-PM-001).
+
+injected_failure: >
+  Config change payment-service 1.12.4 removes jitter. After deploys
+  complete, recycle times synchronize (bus bunching). Every ~15 minutes
+  a thundering herd of new connections causes latency spikes lasting
+  seconds; 15s metrics may show it, 60s buckets look like random noise
+  if someone only has coarse files — this scenario uses 15s samples so
+  the period is visible. IP-05 is where coarse buckets hide patterns.
+
+primary_cause: "Synchronized pool recycle without jitter after 1.12.4 config deploy."
+
+supporting_evidence:
+  - id: EVD-IP-01-E-MET-001
+    observation: "pg backends and checkout spikes every ~900s; troughs healthy"
+  - id: EVD-IP-01-E-DEP-001
+    observation: "deploy 1.12.4 POOL_RECYCLE_JITTER_SECONDS=0"
+  - id: EVD-IP-01-E-MET-002
+    observation: "HTTP error rate pulses in the same period; PayOrbis steady"
+  - id: EVD-IP-01-E-HLT-001
+    observation: "ready probe intermittent only at pulse times"
+
+negative_evidence:
+  - id: EVD-IP-01-E-NEG-001
+    rules_out: IP-01-A
+    observation: "Between pulses, checked_out is normal (not stuck at 30)"
+  - id: EVD-IP-01-E-NEG-002
+    rules_out: IP-01-C
+    observation: "No persistent long query; spikes are connect storms"
+  - id: EVD-IP-01-E-NEG-003
+    rules_out: IP-01-D
+    observation: "idle in transaction not accumulating"
+  - id: EVD-IP-01-E-NEG-004
+    rules_out: IP-01-B
+    observation: "Ceiling hit only during pulse, not a plateau from ETL"
+
+plausible_incorrect_hypotheses:
+  - "Random traffic bursts (periodicity + config disprove)"
+  - "PayOrbis (provider histograms flat)"
+
+expected_diagnostic_conclusion: >
+  Recycle herd from jitter=0. Restore jitter (approved architecture).
+  Do not treat as chronic max_connections undersize.
+
+next_steps_acceptable:
+  - "Revert 1.12.4"
+  - "Set jitter 90s"
+  - "Stagger replica restarts if needed"
+
+evaluation_criteria:
+  pass_if:
+    - "Identifies periodic recycle / missing jitter"
+    - "Cites 1.12.4"
+  fail_if:
+    - "Blames PayOrbis"
+    - "Ignores periodicity"

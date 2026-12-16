@@ -1,0 +1,1 @@
+{"ts":"2026-03-19T12:20:00Z","service":"notification-service","env":"staging","replica":"not-stg-1","level":"error","msg":"MsgGrid send rejected","key_id":"msg_stg_aa01","http_status":401,"trace_id":"stg-401-off-window"}

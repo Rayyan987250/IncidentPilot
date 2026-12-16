@@ -1,0 +1,68 @@
+# rag_ingest: false
+scenario_id: IP-01-D
+family: IP-01
+title: Idle-in-transaction connection leak
+severity: SEV-2
+environment: production
+window:
+  start: "2026-08-21T11:15:00Z"
+  end: "2026-08-21T12:10:00Z"
+informed_by: [SRC-PG-003, SRC-HIKARI-001]
+knowledge_class: proposed_simulation
+determinable: true
+expected_outcome: confirmed_root_cause
+
+description: >
+  Webhook handler opens a transaction, calls PayOrbis (network), and only
+  commits on success. PayOrbis delay plus a missing rollback on exception
+  leaves sessions in idle in transaction, holding locks and pool slots.
+
+injected_failure: >
+  Exception path in webhook after BEGIN never ROLLBACK. Sessions sit
+  idle in transaction for many minutes (state_change old).
+
+primary_cause: "Application leak leaving PostgreSQL sessions idle in transaction."
+
+supporting_evidence:
+  - id: EVD-IP-01-D-PG-001
+    observation: "Dominant state is idle in transaction; state_change 5-40 minutes ago"
+  - id: EVD-IP-01-D-PG-002
+    observation: "Last query is BEGIN or a short UPDATE; not a long SELECT"
+  - id: EVD-IP-01-D-MET-001
+    observation: "checked_out high; CPU low"
+  - id: EVD-IP-01-D-LOG-001
+    observation: "Unhandled exception after BEGIN in webhook worker"
+
+negative_evidence:
+  - id: EVD-IP-01-D-NEG-001
+    rules_out: IP-01-C
+    observation: "state is not active; queries are not running"
+  - id: EVD-IP-01-D-NEG-002
+    rules_out: IP-01-B
+    observation: "backend count elevated but query load idle; may be below 97 early in incident"
+  - id: EVD-IP-01-D-NEG-003
+    rules_out: IP-01-E
+    observation: "monotonic growth of idle-in-txn, not periodic recycle"
+  - id: EVD-IP-01-D-NEG-004
+    rules_out: IP-02-as-primary
+    observation: "PayOrbis may be slow but the distinctive PG state is the leak"
+
+plausible_incorrect_hypotheses:
+  - "Need more max_connections only"
+  - "Index missing (no long active queries)"
+
+expected_diagnostic_conclusion: >
+  Idle-in-transaction leak in webhook path. Fix transaction boundaries;
+  kill idle-in-txn backends with reserved admin if required.
+
+next_steps_acceptable:
+  - "Kill idle-in-txn PIDs"
+  - "Patch webhook finally/rollback"
+  - "Enable leak detection logging (Hikari analogue SRC-HIKARI-001; SQLAlchemy event)"
+
+evaluation_criteria:
+  pass_if:
+    - "Names idle in transaction as the distinguishing state (SRC-PG-003)"
+    - "Does not treat it as slow SQL"
+  fail_if:
+    - "Says server CPU overload"

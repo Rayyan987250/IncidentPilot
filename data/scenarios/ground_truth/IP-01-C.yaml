@@ -1,0 +1,71 @@
+# rag_ingest: false
+scenario_id: IP-01-C
+family: IP-01
+title: Slow queries holding connections
+severity: SEV-1
+environment: production
+window:
+  start: "2026-10-02T19:00:00Z"
+  end: "2026-10-02T19:35:00Z"
+informed_by: [SRC-PG-003, SRC-PRAC-002, SRC-SQLA-001]
+knowledge_class: proposed_simulation
+determinable: true
+expected_outcome: confirmed_root_cause
+
+description: >
+  A missing index / sequential scan on payment_intents for a new list filter
+  holds backends in state=active for tens of seconds. Pools empty because
+  connections are busy executing SQL, not because of a leak or ETL.
+
+injected_failure: >
+  Deploy payment-service 1.18.0 adds GET /v1/payments?q= which issues an
+  unindexed ILIKE scan. Dashboard polling hits it at 20 QPS.
+
+primary_cause: "Long-running active queries occupying pool and server backends."
+
+supporting_evidence:
+  - id: EVD-IP-01-C-PG-001
+    observation: "Many backends state=active; query text shows ILIKE on payment_intents; query_start tens of seconds ago"
+  - id: EVD-IP-01-C-PG-002
+    observation: "wait_event_type often IO or timeout; CPU/IO high"
+  - id: EVD-IP-01-C-DEP-001
+    kind: deployment
+    observation: "1.18.0 rolled out 19:00Z; incident starts ~19:04Z"
+  - id: EVD-IP-01-C-MET-001
+    observation: "checked_out high AND pg active count high"
+  - id: EVD-IP-01-C-LOG-001
+    observation: "Slow query logs; pool timeouts after queries already running"
+
+negative_evidence:
+  - id: EVD-IP-01-C-NEG-001
+    rules_out: IP-01-D
+    observation: "idle in transaction ~0"
+  - id: EVD-IP-01-C-NEG-002
+    rules_out: IP-01-B
+    observation: "backends high but not necessarily at 97 if queries serialize; if at 97, still DISTINCTIVE via query text and CPU"
+  - id: EVD-IP-01-C-NEG-003
+    rules_out: IP-01-E
+    observation: "no 15-minute periodicity"
+  - id: EVD-IP-01-C-NEG-004
+    rules_out: IP-01-A
+    observation: "server is busy executing, not idle while app pool is full of local waiters only"
+
+plausible_incorrect_hypotheses:
+  - "Hardware disk failure without query evidence"
+  - "PayOrbis (no provider delay)"
+
+expected_diagnostic_conclusion: >
+  Slow unindexed query from 1.18.0 holding connections. Rollback or disable
+  the list filter; add index. Distinguish from idle-in-transaction.
+
+next_steps_acceptable:
+  - "Rollback 1.18.0"
+  - "pg_stat_statements / explain the ILIKE"
+  - "Block the new route"
+
+evaluation_criteria:
+  pass_if:
+    - "Ties active long queries + deploy 1.18.0"
+    - "Does not call it a leak"
+  fail_if:
+    - "Primary cause = MsgGrid or RabbitMQ"

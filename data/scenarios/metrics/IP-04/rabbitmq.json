@@ -1,0 +1,5140 @@
+{
+  "samples": [
+    {
+      "ts": "2026-04-03T21:30:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:30:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:30:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:30:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:31:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:31:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:31:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:31:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:32:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:32:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:32:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:32:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:33:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:33:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:33:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:33:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:34:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:34:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:34:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:34:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:35:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:35:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:35:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:35:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:36:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:36:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:36:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:36:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:37:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:37:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:37:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:37:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:38:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:38:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:38:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:38:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:39:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:39:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:39:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:39:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:40:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:40:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:40:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:40:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:41:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:41:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:41:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:41:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:42:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:42:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:42:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:42:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:43:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:43:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:43:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:43:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:44:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:44:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:44:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:44:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:45:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:45:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:45:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:45:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:46:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:46:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:46:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:46:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:47:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:47:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:47:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:47:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:48:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:48:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:48:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:48:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:49:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:49:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 0,
+          "messages_ready": 0
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:49:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 1,
+          "messages_ready": 1
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:49:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 1,
+          "messages_ready": 1
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:50:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 2,
+          "messages_ready": 2
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:50:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 2,
+          "messages_ready": 2
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:50:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 3,
+          "messages_ready": 3
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:50:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 3,
+          "messages_ready": 3
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:51:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 4,
+          "messages_ready": 4
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:51:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 4,
+          "messages_ready": 4
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:51:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 5,
+          "messages_ready": 5
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:51:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 5,
+          "messages_ready": 5
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:52:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 6,
+          "messages_ready": 6
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:52:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 6,
+          "messages_ready": 6
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:52:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 7,
+          "messages_ready": 7
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:52:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 7,
+          "messages_ready": 7
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:53:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 8,
+          "messages_ready": 8
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:53:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 8,
+          "messages_ready": 8
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:53:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 9,
+          "messages_ready": 9
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:53:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 9,
+          "messages_ready": 9
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:54:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 10,
+          "messages_ready": 10
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:54:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 10,
+          "messages_ready": 10
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:54:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 11,
+          "messages_ready": 11
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:54:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 11,
+          "messages_ready": 11
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:55:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 12,
+          "messages_ready": 12
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:55:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 12,
+          "messages_ready": 12
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:55:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 13,
+          "messages_ready": 13
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:55:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 13,
+          "messages_ready": 13
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:56:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 14,
+          "messages_ready": 14
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:56:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 14,
+          "messages_ready": 14
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:56:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 15,
+          "messages_ready": 15
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:56:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 15,
+          "messages_ready": 15
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:57:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 16,
+          "messages_ready": 16
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:57:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 16,
+          "messages_ready": 16
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:57:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 17,
+          "messages_ready": 17
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:57:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 17,
+          "messages_ready": 17
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:58:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 18,
+          "messages_ready": 18
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:58:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 18,
+          "messages_ready": 18
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:58:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 19,
+          "messages_ready": 19
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:58:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 19,
+          "messages_ready": 19
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:59:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 20,
+          "messages_ready": 20
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:59:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 20,
+          "messages_ready": 20
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:59:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 21,
+          "messages_ready": 21
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T21:59:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 21,
+          "messages_ready": 21
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:00:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 22,
+          "messages_ready": 22
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:00:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 22,
+          "messages_ready": 22
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:00:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 23,
+          "messages_ready": 23
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:00:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 23,
+          "messages_ready": 23
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:01:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 24,
+          "messages_ready": 24
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:01:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 24,
+          "messages_ready": 24
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:01:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 25,
+          "messages_ready": 25
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:01:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 25,
+          "messages_ready": 25
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:02:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 26,
+          "messages_ready": 26
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:02:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 26,
+          "messages_ready": 26
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:02:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 27,
+          "messages_ready": 27
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:02:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 27,
+          "messages_ready": 27
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:03:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 28,
+          "messages_ready": 28
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:03:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 28,
+          "messages_ready": 28
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:03:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 29,
+          "messages_ready": 29
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:03:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 29,
+          "messages_ready": 29
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:04:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 30,
+          "messages_ready": 30
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:04:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 30,
+          "messages_ready": 30
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:04:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 31,
+          "messages_ready": 31
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:04:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 31,
+          "messages_ready": 31
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:05:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 32,
+          "messages_ready": 32
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:05:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 32,
+          "messages_ready": 32
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:05:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 33,
+          "messages_ready": 33
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:05:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 33,
+          "messages_ready": 33
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:06:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 34,
+          "messages_ready": 34
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:06:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 34,
+          "messages_ready": 34
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:06:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 35,
+          "messages_ready": 35
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:06:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 35,
+          "messages_ready": 35
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:07:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 36,
+          "messages_ready": 36
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:07:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 36,
+          "messages_ready": 36
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:07:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 37,
+          "messages_ready": 37
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:07:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 37,
+          "messages_ready": 37
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:08:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 38,
+          "messages_ready": 38
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:08:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 38,
+          "messages_ready": 38
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:08:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 39,
+          "messages_ready": 39
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:08:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 39,
+          "messages_ready": 39
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:09:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 40,
+          "messages_ready": 40
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:09:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 40,
+          "messages_ready": 40
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:09:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 41,
+          "messages_ready": 41
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:09:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 41,
+          "messages_ready": 41
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:10:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 42,
+          "messages_ready": 42
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:10:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 42,
+          "messages_ready": 42
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:10:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 43,
+          "messages_ready": 43
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:10:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 43,
+          "messages_ready": 43
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:11:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 44,
+          "messages_ready": 44
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:11:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 44,
+          "messages_ready": 44
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:11:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 45,
+          "messages_ready": 45
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:11:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 45,
+          "messages_ready": 45
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:12:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 46,
+          "messages_ready": 46
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:12:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 46,
+          "messages_ready": 46
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:12:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 47,
+          "messages_ready": 47
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:12:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 47,
+          "messages_ready": 47
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:13:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 48,
+          "messages_ready": 48
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:13:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 48,
+          "messages_ready": 48
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:13:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 49,
+          "messages_ready": 49
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:13:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 49,
+          "messages_ready": 49
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:14:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 50,
+          "messages_ready": 50
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:14:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 50,
+          "messages_ready": 50
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:14:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 51,
+          "messages_ready": 51
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:14:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 51,
+          "messages_ready": 51
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:15:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 52,
+          "messages_ready": 52
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:15:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 52,
+          "messages_ready": 52
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:15:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 53,
+          "messages_ready": 53
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:15:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 53,
+          "messages_ready": 53
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:16:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 54,
+          "messages_ready": 54
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:16:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 54,
+          "messages_ready": 54
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:16:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 55,
+          "messages_ready": 55
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:16:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 55,
+          "messages_ready": 55
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:17:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 56,
+          "messages_ready": 56
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:17:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 56,
+          "messages_ready": 56
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:17:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 57,
+          "messages_ready": 57
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:17:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 57,
+          "messages_ready": 57
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:18:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 58,
+          "messages_ready": 58
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:18:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 58,
+          "messages_ready": 58
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:18:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 59,
+          "messages_ready": 59
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:18:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 59,
+          "messages_ready": 59
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:19:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 60,
+          "messages_ready": 60
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:19:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 60,
+          "messages_ready": 60
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:19:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 61,
+          "messages_ready": 61
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:19:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 61,
+          "messages_ready": 61
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:20:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 62,
+          "messages_ready": 62
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:20:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 62,
+          "messages_ready": 62
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:20:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 63,
+          "messages_ready": 63
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:20:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 63,
+          "messages_ready": 63
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:21:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 64,
+          "messages_ready": 64
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:21:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 64,
+          "messages_ready": 64
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:21:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 65,
+          "messages_ready": 65
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:21:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 65,
+          "messages_ready": 65
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:22:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 66,
+          "messages_ready": 66
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:22:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 66,
+          "messages_ready": 66
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:22:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 67,
+          "messages_ready": 67
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:22:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 67,
+          "messages_ready": 67
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:23:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 68,
+          "messages_ready": 68
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:23:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 68,
+          "messages_ready": 68
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:23:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 69,
+          "messages_ready": 69
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:23:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 69,
+          "messages_ready": 69
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:24:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 70,
+          "messages_ready": 70
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:24:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 70,
+          "messages_ready": 70
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:24:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 71,
+          "messages_ready": 71
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:24:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 71,
+          "messages_ready": 71
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:25:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 72,
+          "messages_ready": 72
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:25:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 72,
+          "messages_ready": 72
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:25:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 73,
+          "messages_ready": 73
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:25:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 73,
+          "messages_ready": 73
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:26:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 74,
+          "messages_ready": 74
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:26:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 74,
+          "messages_ready": 74
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:26:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 75,
+          "messages_ready": 75
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:26:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 75,
+          "messages_ready": 75
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:27:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 76,
+          "messages_ready": 76
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:27:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 76,
+          "messages_ready": 76
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:27:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 77,
+          "messages_ready": 77
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:27:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 77,
+          "messages_ready": 77
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:28:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 78,
+          "messages_ready": 78
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:28:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 78,
+          "messages_ready": 78
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:28:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 79,
+          "messages_ready": 79
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:28:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 79,
+          "messages_ready": 79
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:29:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 80,
+          "messages_ready": 80
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:29:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 80,
+          "messages_ready": 80
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:29:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 81,
+          "messages_ready": 81
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:29:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 81,
+          "messages_ready": 81
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:30:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 82,
+          "messages_ready": 82
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:30:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 82,
+          "messages_ready": 82
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:30:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 83,
+          "messages_ready": 83
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:30:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 83,
+          "messages_ready": 83
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:31:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 84,
+          "messages_ready": 84
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:31:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 84,
+          "messages_ready": 84
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:31:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 85,
+          "messages_ready": 85
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:31:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 85,
+          "messages_ready": 85
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:32:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 86,
+          "messages_ready": 86
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:32:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 86,
+          "messages_ready": 86
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:32:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 87,
+          "messages_ready": 87
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:32:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 87,
+          "messages_ready": 87
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:33:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 88,
+          "messages_ready": 88
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:33:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 88,
+          "messages_ready": 88
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:33:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 89,
+          "messages_ready": 89
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:33:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 89,
+          "messages_ready": 89
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:34:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 90,
+          "messages_ready": 90
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:34:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 90,
+          "messages_ready": 90
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:34:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 91,
+          "messages_ready": 91
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:34:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 91,
+          "messages_ready": 91
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:35:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 92,
+          "messages_ready": 92
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:35:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 92,
+          "messages_ready": 92
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:35:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 93,
+          "messages_ready": 93
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:35:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 93,
+          "messages_ready": 93
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:36:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 94,
+          "messages_ready": 94
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:36:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 94,
+          "messages_ready": 94
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:36:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 95,
+          "messages_ready": 95
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:36:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 95,
+          "messages_ready": 95
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:37:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 96,
+          "messages_ready": 96
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:37:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 96,
+          "messages_ready": 96
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:37:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 97,
+          "messages_ready": 97
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:37:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 97,
+          "messages_ready": 97
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:38:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 98,
+          "messages_ready": 98
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:38:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 98,
+          "messages_ready": 98
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:38:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 99,
+          "messages_ready": 99
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:38:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 99,
+          "messages_ready": 99
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:39:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 100,
+          "messages_ready": 100
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:39:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 100,
+          "messages_ready": 100
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:39:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 101,
+          "messages_ready": 101
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:39:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 101,
+          "messages_ready": 101
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:40:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 102,
+          "messages_ready": 102
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:40:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 102,
+          "messages_ready": 102
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:40:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 103,
+          "messages_ready": 103
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:40:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 103,
+          "messages_ready": 103
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:41:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 104,
+          "messages_ready": 104
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:41:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 104,
+          "messages_ready": 104
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:41:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 105,
+          "messages_ready": 105
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:41:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 105,
+          "messages_ready": 105
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:42:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 106,
+          "messages_ready": 106
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:42:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 106,
+          "messages_ready": 106
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:42:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 107,
+          "messages_ready": 107
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:42:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 107,
+          "messages_ready": 107
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:43:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 108,
+          "messages_ready": 108
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:43:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 108,
+          "messages_ready": 108
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:43:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 109,
+          "messages_ready": 109
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:43:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 109,
+          "messages_ready": 109
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:44:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 110,
+          "messages_ready": 110
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:44:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 110,
+          "messages_ready": 110
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:44:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 111,
+          "messages_ready": 111
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:44:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 111,
+          "messages_ready": 111
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:45:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 112,
+          "messages_ready": 112
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:45:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 112,
+          "messages_ready": 112
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:45:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 113,
+          "messages_ready": 113
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:45:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 113,
+          "messages_ready": 113
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:46:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 114,
+          "messages_ready": 114
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:46:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 114,
+          "messages_ready": 114
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:46:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 115,
+          "messages_ready": 115
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:46:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 115,
+          "messages_ready": 115
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:47:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 116,
+          "messages_ready": 116
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:47:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 116,
+          "messages_ready": 116
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:47:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 117,
+          "messages_ready": 117
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:47:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 117,
+          "messages_ready": 117
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:48:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 118,
+          "messages_ready": 118
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:48:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 118,
+          "messages_ready": 118
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:48:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 119,
+          "messages_ready": 119
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:48:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 119,
+          "messages_ready": 119
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:49:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 120,
+          "messages_ready": 120
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:49:15Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 120,
+          "messages_ready": 120
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:49:30Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 121,
+          "messages_ready": 121
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:49:45Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 121,
+          "messages_ready": 121
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    },
+    {
+      "ts": "2026-04-03T22:50:00Z",
+      "vhost": "/production",
+      "queues": {
+        "notifications.send.dlq": {
+          "messages": 122,
+          "messages_ready": 122
+        },
+        "notifications.send": {
+          "messages_ready": 40,
+          "messages_unacked": 8,
+          "consumers": 3,
+          "prefetch": 20
+        }
+      }
+    }
+  ]
+}

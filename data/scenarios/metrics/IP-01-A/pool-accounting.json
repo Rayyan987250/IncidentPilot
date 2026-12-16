@@ -1,0 +1,8 @@
+{
+  "note": "pay-1 idle+checked_out+overflow == backends for that app_name; pending is not a backend",
+  "pool_size": 20,
+  "max_overflow": 10,
+  "max_checkouts_per_replica": 30,
+  "usable_server_slots": 97,
+  "snapshot_backend_count": 52
+}

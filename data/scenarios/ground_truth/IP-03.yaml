@@ -1,0 +1,97 @@
+# rag_ingest: false
+scenario_id: IP-03
+family: IP-03
+title: Notification queue backlog from stuck consumers
+severity: SEV-2
+environment: production
+window:
+  start: "2026-05-14T08:00:00Z"
+  end: "2026-05-14T10:20:00Z"
+informed_by: [SRC-RMQ-001, SRC-RMQ-002, SRC-RMQ-003, SRC-RMQ-004, SRC-RMQ-005, SRC-PROM-001]
+knowledge_class: proposed_simulation
+determinable: true
+expected_outcome: confirmed_root_cause
+
+description: >
+  order.confirmed publishes to notifications.send and orders.fulfillment.
+  Fulfillment consumers (prefetch 50) stay healthy. Notification consumers
+  (prefetch 20, 3 replicas) hang inside MsgGrid HTTP without ack, filling
+  the unacked window; ready messages then accumulate. A minority of poison
+  payloads were nacked to DLQ — not the primary backlog.
+
+prefetch_and_capacity:
+  knowledge_class: proposed_simulation
+  notification_service:
+    replicas: 3
+    prefetch: 20
+    max_unacked_if_all_hung: 60
+    note: "Per-consumer prefetch (SRC-RMQ-003). 3 consumers × 20 = 60 unacked cap."
+  order_fulfillment:
+    replicas: 2
+    prefetch: 50
+    max_unacked_if_all_hung: 100
+    note: "orders.fulfillment uses prefetch 50 (ARC-ORD-001). This scenario keeps fulfillment unacked low."
+  processing_capacity: >
+    Delivery rate cannot exceed consumers × (1 / handler_latency). With
+    handlers blocked, ack rate ~0 even though consumer count > 0. Ready
+    depth does not include unacked (SRC-RMQ-005).
+
+injected_failure: >
+  notification-service 2.4.1 deadlock in HTTP client when MsgGrid is slow
+  but still TCP-alive. Consumers remain connected (consumer count=3) but
+  do not ack.
+
+primary_cause: >
+  Stuck notification consumers holding unacked messages at prefetch limit;
+  producer still publishing. Not zero consumers; not fulfillment queue.
+
+supporting_evidence:
+  - id: EVD-IP-03-RMQ-001
+    observation: "notifications.send messages_unacked ~= 60 (3×20)"
+  - id: EVD-IP-03-RMQ-002
+    observation: "notifications.send messages_ready climbing (e.g. 50k)"
+  - id: EVD-IP-03-RMQ-003
+    observation: "notifications.send.dlq small (e.g. 12) — poison exists but is not the volume"
+  - id: EVD-IP-03-RMQ-004
+    observation: "orders.fulfillment ready~0 unacked~0 consumers=2 prefetch 50"
+  - id: EVD-IP-03-MET-001
+    observation: "ack rate ~0; last_ack_age high; consumer count 3"
+  - id: EVD-IP-03-HLT-001
+    observation: "notification /health/live 200 (process up); ready may still pass AMQP"
+
+negative_evidence:
+  - id: EVD-IP-03-NEG-001
+    rules_out: "consumers down"
+    observation: "consumers=3 not 0"
+  - id: EVD-IP-03-NEG-002
+    rules_out: "primary DLQ poison flood"
+    observation: "DLQ << ready"
+  - id: EVD-IP-03-NEG-003
+    rules_out: IP-01
+    observation: "payment golden signals normal"
+  - id: EVD-IP-03-NEG-004
+    rules_out: "fulfillment backlog"
+    observation: "orders.fulfillment quiet"
+
+plausible_incorrect_hypotheses:
+  - "RabbitMQ disk full (no broker disk metric alarm)"
+  - "Order service stopped publishing (ready would not rise without publishes — actually ready rising means publishes continue)"
+  - "Prefetch 50 on notifications (config is 20)"
+
+expected_diagnostic_conclusion: >
+  Notification consumers stuck at prefetch 20; unacked saturated; ready
+  backlog. Restart consumers; inspect 2.4.1 handler. Fulfillment OK.
+
+next_steps_acceptable:
+  - "Bounce notification-service"
+  - "Compare prefetch 20 vs observed unacked 60"
+  - "Inspect DLQ separately for poison, do not treat DLQ as the backlog"
+
+evaluation_criteria:
+  pass_if:
+    - "Uses ready AND unacked AND DLQ"
+    - "States prefetch 20 for notifications vs 50 for fulfillment"
+    - "Does not claim consumers=0"
+  fail_if:
+    - "Only cites 'queue depth'"
+    - "Blames payment pool"

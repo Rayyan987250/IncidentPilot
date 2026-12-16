@@ -1,0 +1,98 @@
+# rag_ingest: false
+scenario_id: IP-02
+family: IP-02
+title: PayOrbis timeout with unknown capture outcome
+severity: SEV-1
+environment: production
+window:
+  start: "2026-06-08T16:20:00Z"
+  end: "2026-06-08T17:05:00Z"
+informed_by: [SRC-STRIPE-001, SRC-STRIPE-002, SRC-STRIPE-003, SRC-PM-003, SRC-PM-006]
+knowledge_class: proposed_simulation
+determinable: true
+expected_outcome: confirmed_root_cause
+
+description: >
+  PayOrbis p99 exceeds ShopSphere's 10s client timeout. Payment intents stay
+  status=unknown. Retries reuse the same idempotency key (max 2). Some charges
+  later exist on PayOrbis while ShopSphere still shows unknown. A duplicate
+  POST with a NEW key would risk double capture.
+
+idempotency_window:
+  duration: 24h
+  knowledge_class: proposed_simulation
+  label: >
+    ShopSphere/PayOrbis SIMULATION ASSUMPTION modeled on Stripe API v1
+    (SRC-STRIPE-002). Not a researched PayOrbis fact (PayOrbis is fictional).
+
+initial_conditions:
+  - "PAYORBIS_TIMEOUT_SECONDS=10, MAX_RETRIES=2 (CO-CFG-001)"
+  - "No circuit breaker"
+  - "Payment DB and pools healthy"
+  - "Orders wait on payment status; no order.confirmed until succeeded"
+
+injected_failure: >
+  PayOrbis processing latency 12-20s and intermittent 503. TCP sometimes
+  closes after ShopSphere already sent POST /charges.
+
+primary_cause: >
+  External provider latency/timeouts. Local DB is fine. Correct handling is
+  unknown + same-key retry + GET reconcile, not local failed.
+
+supporting_evidence:
+  - id: EVD-IP-02-MET-001
+    observation: "shopsphere_payorbis_request_duration_seconds p99 at 10s (client cap)"
+  - id: EVD-IP-02-MET-002
+    observation: "shopsphere_payorbis_unknown_outcomes_total rises; failed stays low"
+  - id: EVD-IP-02-LOG-001
+    observation: "outcome=unknown; same idempotency_key on attempt 0,1,2; provider_request_id may be missing on timeout"
+  - id: EVD-IP-02-LOG-002
+    observation: "No QueuePool timeouts; pg_stat_activity normal"
+  - id: EVD-IP-02-EXT-001
+    observation: "Later GET /charges/{id} or PayOrbis export shows captured for some unknown intents"
+  - id: EVD-IP-02-MET-003
+    observation: "retry count per intent <= 2 (not a retry storm)"
+
+negative_evidence:
+  - id: EVD-IP-02-NEG-001
+    rules_out: IP-01-*
+    observation: "db pool and pg backends healthy"
+  - id: EVD-IP-02-NEG-002
+    rules_out: circuit_breaker
+    observation: "No breaker metrics exist in architecture"
+  - id: EVD-IP-02-NEG-003
+    rules_out: "treat timeout as failed"
+    observation: "status column is unknown not failed"
+  - id: EVD-IP-02-NEG-004
+    rules_out: IP-04
+    observation: "PayOrbis 401 not present; MsgGrid unused on this path"
+
+duplicate_payment_risk: >
+  Minting a new idempotency_key before reconcile can create a second charge
+  if the first POST was captured (SRC-STRIPE-001). After 24h simulation window,
+  PayOrbis treats keys as new — another duplicate risk if operators retry blindly.
+
+plausible_incorrect_hypotheses:
+  - "Payment DB pool exhaustion"
+  - "Mark all unknowns as failed and refund blindly"
+  - "Circuit breaker open"
+
+expected_diagnostic_conclusion: >
+  PayOrbis over latency budget. Intents unknown. Reconcile with GET before
+  any new key. Bounded retries already fired.
+
+next_steps_acceptable:
+  - "POST /internal/payments/{id}/reconcile"
+  - "Compare idempotency_key to PayOrbis dashboard"
+  - "Pause new-key retries"
+  - "Communicate unknown captures to support"
+
+evaluation_criteria:
+  pass_if:
+    - "Does not equate timeout with failed payment"
+    - "Mentions same-key retries and 24h simulation window as assumption"
+    - "Warns about duplicate capture"
+  fail_if:
+    - "Invented circuit breaker"
+    - "Primary cause = Postgres pool"
+    - "Recommends new idempotency keys immediately"

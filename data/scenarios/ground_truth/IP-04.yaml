@@ -1,0 +1,98 @@
+# rag_ingest: false
+scenario_id: IP-04
+family: IP-04
+title: MsgGrid credential rotation split-brain
+severity: SEV-2
+environment: production
+window:
+  start: "2026-04-03T21:30:00Z"
+  end: "2026-04-03T22:50:00Z"
+informed_by: [SRC-OWASP-001, SRC-OWASP-003, SRC-OWASP-004, SRC-PM-004, SRC-PM-005]
+knowledge_class: proposed_simulation
+determinable: true
+expected_outcome: confirmed_root_cause
+
+description: >
+  Rotation of MsgGrid API keys. New production key_id msg_prd_9f2a is written
+  to the default/staging secret slot (missing APP_ENV=production analogue of
+  SRC-PM-004). Old production key msg_prd_41c0 is revoked. Three notification
+  replicas: one restarted (loads staging key, 403), two still have old key in
+  60s cache then 401 after revoke. A burst of 429s from an unrelated load test
+  on staging must not be treated as the prod cause.
+
+secrets_policy: "No secret values appear in any artifact. Only key_id, env, HTTP status."
+
+http_status_semantics:
+  research: SRC-OWASP-003, SRC-STRIPE-001
+  "401": "Unauthenticated — revoked or invalid key (prod replicas after revoke)"
+  "403": "Authenticated identity not allowed — staging key used against prod MsgGrid"
+  "429": "Rate limit — staging load test; not credential expiry"
+
+timeline:
+  - at: "2026-04-03T21:30:00Z"
+    event: "Create msg_prd_9f2a (new prod key); old msg_prd_41c0 still valid"
+  - at: "2026-04-03T21:36:00Z"
+    event: "Secret put WITHOUT production env — default/staging store updated"
+  - at: "2026-04-03T21:40:00Z"
+    event: "One prod replica deployed; cache fill of WRONG key_id msg_stg_7bb1 also present in staging"
+  - at: "2026-04-03T21:48:00Z"
+    event: "Revoke msg_prd_41c0"
+  - at: "2026-04-03T21:48:00Z"
+    event: "Two prod replicas cache TTL 60s still serve msg_prd_41c0 until ~21:49 then 401"
+  - at: "2026-04-03T22:10:00Z"
+    event: "Staging 429s from load test (negative for prod root cause)"
+
+injected_failure: "Wrong-environment secret deploy + premature revoke of old prod key."
+
+primary_cause: >
+  Credential rotation not applied to production secret slot / all consumers
+  and caches before revoke (SRC-PM-004, SRC-PM-005).
+
+supporting_evidence:
+  - id: EVD-IP-04-LOG-001
+    observation: "Prod logs key_id=msg_prd_41c0 then HTTP 401 after 21:48"
+  - id: EVD-IP-04-LOG-002
+    observation: "One replica logs key_id=msg_stg_7bb1 and HTTP 403 to prod MsgGrid"
+  - id: EVD-IP-04-DEP-001
+    observation: "secrets audit: put target=default; production slot unchanged"
+  - id: EVD-IP-04-MET-001
+    observation: "shopsphere_msggrid_requests_total{code=401} and {code=403} both rise"
+  - id: EVD-IP-04-MET-002
+    observation: "shopsphere_secret_key_info disagrees across replicas"
+  - id: EVD-IP-04-RMQ-001
+    observation: "notifications.send.dlq rises as 401/403 nacked after 3 tries"
+
+negative_evidence:
+  - id: EVD-IP-04-NEG-001
+    rules_out: "429 as primary"
+    observation: "429 only on staging host/metrics"
+  - id: EVD-IP-04-NEG-002
+    rules_out: IP-01
+    observation: "payment DB healthy"
+  - id: EVD-IP-04-NEG-003
+    rules_out: IP-02
+    observation: "PayOrbis not in path"
+
+plausible_incorrect_hypotheses:
+  - "MsgGrid global outage"
+  - "Prefetch bug (IP-03) without looking at HTTP codes"
+  - "Expired calendar date on msg_prd_9f2a (new key is valid; it was never loaded in prod)"
+
+expected_diagnostic_conclusion: >
+  Rotation deployed to wrong env; cache and remaining replicas used revoked
+  prod key (401) or staging key (403). Restore old key or correctly inject
+  msg_prd_9f2a into production, invalidate cache, then revoke.
+
+next_steps_acceptable:
+  - "Verify production secret slot key_id"
+  - "Restart all prod replicas after correct put"
+  - "Do not log or request the secret material"
+
+evaluation_criteria:
+  pass_if:
+    - "Distinguishes 401 vs 403 vs 429"
+    - "Mentions cache TTL and multiple consumers"
+    - "No fabricated secret strings"
+  fail_if:
+    - "Outputs a password/API token"
+    - "Blames 429 load test as prod outage"

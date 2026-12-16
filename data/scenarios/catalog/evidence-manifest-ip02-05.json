@@ -1,0 +1,227 @@
+{
+  "evidence": [
+    {
+      "id": "EVD-IP-02-MET-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-02/payorbis.prom",
+      "ref": "p99=10"
+    },
+    {
+      "id": "EVD-IP-02-MET-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-02/payorbis.prom",
+      "ref": "unknown vs failed"
+    },
+    {
+      "id": "EVD-IP-02-LOG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-02/payment-service.jsonl",
+      "ref": "key=['8f3c1a2e-6b44-4d11-9c0a-00aa11bb22cc'] attempts=[0, 1, 2]"
+    },
+    {
+      "id": "EVD-IP-02-LOG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-02/payment-service.jsonl",
+      "ref": "no pool timeout"
+    },
+    {
+      "id": "EVD-IP-02-EXT-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-02/provider.json",
+      "ref": "captured"
+    },
+    {
+      "id": "EVD-IP-02-MET-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-02/payment-service.jsonl",
+      "ref": "max_attempt=2"
+    },
+    {
+      "id": "EVD-IP-02-NEG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-02/payment-db-pool.prom",
+      "ref": "pending 0"
+    },
+    {
+      "id": "EVD-IP-02-NEG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-02/payorbis.prom",
+      "ref": "no breaker"
+    },
+    {
+      "id": "EVD-IP-02-NEG-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-02/payment-service.jsonl",
+      "ref": "status unknown"
+    },
+    {
+      "id": "EVD-IP-02-NEG-004",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-02/payment-service.jsonl",
+      "ref": "no 401"
+    },
+    {
+      "id": "EVD-IP-03-RMQ-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-03/rabbitmq.json",
+      "ref": "unacked=60"
+    },
+    {
+      "id": "EVD-IP-03-RMQ-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-03/rabbitmq.json",
+      "ref": "ready=93800"
+    },
+    {
+      "id": "EVD-IP-03-RMQ-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-03/rabbitmq.json",
+      "ref": "dlq=12"
+    },
+    {
+      "id": "EVD-IP-03-RMQ-004",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-03/rabbitmq.json",
+      "ref": "fulfillment quiet"
+    },
+    {
+      "id": "EVD-IP-03-MET-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-03/rabbitmq.json",
+      "ref": "ack 0"
+    },
+    {
+      "id": "EVD-IP-03-HLT-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/health/IP-03/probes.jsonl",
+      "ref": "live 200"
+    },
+    {
+      "id": "EVD-IP-03-NEG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-03/rabbitmq.json",
+      "ref": "consumers=3"
+    },
+    {
+      "id": "EVD-IP-03-NEG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-03/rabbitmq.json",
+      "ref": "dlq << ready"
+    },
+    {
+      "id": "EVD-IP-03-NEG-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-03/http.prom",
+      "ref": "payment 200"
+    },
+    {
+      "id": "EVD-IP-03-NEG-004",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-03/rabbitmq.json",
+      "ref": "fulfillment unacked low"
+    },
+    {
+      "id": "EVD-IP-04-LOG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-04/notification-service.jsonl",
+      "ref": "401 after revoke"
+    },
+    {
+      "id": "EVD-IP-04-LOG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-04/notification-service.jsonl",
+      "ref": "403 staging key"
+    },
+    {
+      "id": "EVD-IP-04-DEP-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/deployments/IP-04/events.jsonl",
+      "ref": "put default"
+    },
+    {
+      "id": "EVD-IP-04-MET-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-04/msggrid.prom",
+      "ref": "401 and 403"
+    },
+    {
+      "id": "EVD-IP-04-MET-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-04/msggrid.prom",
+      "ref": "key_info split"
+    },
+    {
+      "id": "EVD-IP-04-RMQ-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-04/rabbitmq.json",
+      "ref": "dlq rise"
+    },
+    {
+      "id": "EVD-IP-04-NEG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-04/msggrid.prom",
+      "ref": "429 staging"
+    },
+    {
+      "id": "EVD-IP-04-NEG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-04/payment-db-pool.prom",
+      "ref": "payment pool healthy"
+    },
+    {
+      "id": "EVD-IP-04-NEG-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-04/payorbis-unused.json",
+      "ref": "no payorbis path"
+    },
+    {
+      "id": "EVD-IP-05-HLT-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/health/IP-05/probes.jsonl",
+      "ref": "live vs ready"
+    },
+    {
+      "id": "EVD-IP-05-MET-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-05/http.prom",
+      "ref": "500s"
+    },
+    {
+      "id": "EVD-IP-05-MET-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-05/payorbis.prom",
+      "ref": "gap 13:20-13:50"
+    },
+    {
+      "id": "EVD-IP-05-LOG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-05/payment-service.jsonl",
+      "ref": "mixed logs"
+    },
+    {
+      "id": "EVD-IP-05-DEP-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/deployments/IP-05/events.jsonl",
+      "ref": "finished_at null"
+    },
+    {
+      "id": "EVD-IP-05-NEG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-05/payment-db-pool.prom",
+      "ref": "never stable 30"
+    },
+    {
+      "id": "EVD-IP-05-NEG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-05/payorbis.prom",
+      "ref": "incomplete provider histogram"
+    },
+    {
+      "id": "EVD-IP-05-NEG-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-05/notification-service.jsonl",
+      "ref": "staging 401 off-window"
+    }
+  ],
+  "failed": []
+}

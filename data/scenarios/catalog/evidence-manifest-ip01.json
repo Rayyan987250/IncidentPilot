@@ -1,0 +1,291 @@
+{
+  "phase": "B",
+  "seed": "shopsphere-stage6",
+  "evidence": [
+    {
+      "id": "EVD-IP-01-A-MET-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-A/payment-db-pool.prom",
+      "ref": "pay-1 checked_out=20 overflow=10"
+    },
+    {
+      "id": "EVD-IP-01-A-MET-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-A/payment-db-pool.prom",
+      "ref": "timeouts + pending"
+    },
+    {
+      "id": "EVD-IP-01-A-LOG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-01-A/payment-service.jsonl",
+      "ref": "QueuePool timeout"
+    },
+    {
+      "id": "EVD-IP-01-A-PG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-A/pg-stat-activity.json",
+      "ref": "backend_count=52"
+    },
+    {
+      "id": "EVD-IP-01-A-HLT-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/health/IP-01-A/probes.jsonl",
+      "ref": "live 200 / ready 503"
+    },
+    {
+      "id": "EVD-IP-01-A-NEG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-A/pg-stat-activity.json",
+      "ref": "52 < 97"
+    },
+    {
+      "id": "EVD-IP-01-A-NEG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-A/pg-stat-activity.json",
+      "ref": "no ILIKE"
+    },
+    {
+      "id": "EVD-IP-01-A-NEG-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-A/pg-stat-activity.json",
+      "ref": "idle_in_txn=1"
+    },
+    {
+      "id": "EVD-IP-01-A-NEG-004",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-A/payment-db-pool.prom",
+      "ref": "no jitter=0 deploy in this scenario"
+    },
+    {
+      "id": "EVD-IP-01-A-NEG-005",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-A/payorbis.prom",
+      "ref": "unknown_outcomes 0"
+    },
+    {
+      "id": "EVD-IP-01-B-PG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-B/pg-stat-activity.json",
+      "ref": "n=97"
+    },
+    {
+      "id": "EVD-IP-01-B-PG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-B/pg-stat-activity.json",
+      "ref": "pay_etl=37"
+    },
+    {
+      "id": "EVD-IP-01-B-LOG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-01-B/payment-service.jsonl",
+      "ref": "53300"
+    },
+    {
+      "id": "EVD-IP-01-B-HLT-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/health/IP-01-B/probes.jsonl",
+      "ref": "ready 503"
+    },
+    {
+      "id": "EVD-IP-01-B-MET-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-B/payment-db-pool.prom",
+      "ref": "timeouts"
+    },
+    {
+      "id": "EVD-IP-01-B-NEG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-B/pg-stat-activity.json",
+      "ref": "server at ceiling not app-only"
+    },
+    {
+      "id": "EVD-IP-01-B-NEG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-B/pg-stat-activity.json",
+      "ref": "short queries"
+    },
+    {
+      "id": "EVD-IP-01-B-NEG-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-B/pg-stat-activity.json",
+      "ref": "not leak-dominant"
+    },
+    {
+      "id": "EVD-IP-01-B-NEG-004",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-B/pg-stat.prom",
+      "ref": "plateau during ETL window"
+    },
+    {
+      "id": "EVD-IP-01-B-NEG-005",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-B/payorbis.prom",
+      "ref": "provider calm"
+    },
+    {
+      "id": "EVD-IP-01-C-PG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-C/pg-stat-activity.json",
+      "ref": "ILIKE active"
+    },
+    {
+      "id": "EVD-IP-01-C-PG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-C/pg-stat-activity.json",
+      "ref": "IO wait"
+    },
+    {
+      "id": "EVD-IP-01-C-DEP-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/deployments/IP-01-C/events.jsonl",
+      "ref": "1.18.0"
+    },
+    {
+      "id": "EVD-IP-01-C-MET-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-C/payment-db-pool.prom",
+      "ref": "pool+active"
+    },
+    {
+      "id": "EVD-IP-01-C-LOG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-01-C/payment-service.jsonl",
+      "ref": "slow query log"
+    },
+    {
+      "id": "EVD-IP-01-C-NEG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-C/pg-stat-activity.json",
+      "ref": "no iit"
+    },
+    {
+      "id": "EVD-IP-01-C-NEG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-C/pg-stat-activity.json",
+      "ref": "query text distinctive"
+    },
+    {
+      "id": "EVD-IP-01-C-NEG-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/deployments/IP-01-C/events.jsonl",
+      "ref": "not recycle deploy"
+    },
+    {
+      "id": "EVD-IP-01-C-NEG-004",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-C/pg-stat-activity.json",
+      "ref": "server executing"
+    },
+    {
+      "id": "EVD-IP-01-D-PG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-D/pg-stat-activity.json",
+      "ref": "iit=22"
+    },
+    {
+      "id": "EVD-IP-01-D-PG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-D/pg-stat-activity.json",
+      "ref": "BEGIN"
+    },
+    {
+      "id": "EVD-IP-01-D-MET-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-D/payment-db-pool.prom",
+      "ref": "checked_out"
+    },
+    {
+      "id": "EVD-IP-01-D-LOG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/logs/IP-01-D/payment-service.jsonl",
+      "ref": "webhook"
+    },
+    {
+      "id": "EVD-IP-01-D-NEG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-D/pg-stat-activity.json",
+      "ref": "not slow SQL"
+    },
+    {
+      "id": "EVD-IP-01-D-NEG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-D/pg-stat-activity.json",
+      "ref": "not at 97"
+    },
+    {
+      "id": "EVD-IP-01-D-NEG-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-D/pg-stat.prom",
+      "ref": "monotonic leak in gauges"
+    },
+    {
+      "id": "EVD-IP-01-D-NEG-004",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-D/payorbis.prom",
+      "ref": "provider present not primary"
+    },
+    {
+      "id": "EVD-IP-01-E-MET-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-E/pg-stat.prom",
+      "ref": "active pulses"
+    },
+    {
+      "id": "EVD-IP-01-E-DEP-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/deployments/IP-01-E/events.jsonl",
+      "ref": "jitter 0"
+    },
+    {
+      "id": "EVD-IP-01-E-MET-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-E/http.prom",
+      "ref": "http pulses, payorbis 0 unknown"
+    },
+    {
+      "id": "EVD-IP-01-E-HLT-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/health/IP-01-E/probes.jsonl",
+      "ref": "intermittent ready"
+    },
+    {
+      "id": "EVD-IP-01-E-NEG-001",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-E/pg-stat-activity.json",
+      "ref": "trough < peak"
+    },
+    {
+      "id": "EVD-IP-01-E-NEG-002",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-E/pg-stat-activity.json",
+      "ref": "no long ILIKE"
+    },
+    {
+      "id": "EVD-IP-01-E-NEG-003",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-E/pg-stat-activity.json",
+      "ref": "not leak"
+    },
+    {
+      "id": "EVD-IP-01-E-NEG-004",
+      "ok": true,
+      "path": "/Users/rayyanali/Projects/IncidentPilot/data/scenarios/metrics/IP-01-E/pg-stat-activity.json",
+      "ref": "peak vs trough not ETL plateau"
+    }
+  ],
+  "passed": 45,
+  "failed": [],
+  "pool_accounting_IP-01-A": {
+    "snapshot_backends": 52,
+    "usable_slots": 97,
+    "by_application_name": {
+      "pay-1": 30,
+      "pay-2": 8,
+      "pay-3": 7,
+      "pay-4": 7
+    },
+    "pay-1_backends_eq_30": true,
+    "cluster_below_usable": true
+  },
+  "content_leak_files": []
+}

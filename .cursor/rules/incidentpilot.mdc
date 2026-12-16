@@ -1,0 +1,14 @@
+---
+description: IncidentPilot architecture and bootstrap constraints for all agents
+alwaysApply: true
+---
+
+Follow `AGENTS.md` at the repository root.
+
+Stack: Python 3.11, uv, LlamaIndex Workflows, FastAPI, NiceGUI console, PostgreSQL + pgvector, Ollama, Phoenix. Do not introduce Next.js.
+
+Do not add Qdrant, Redis, Celery, LangGraph, Kubernetes, or multi-agent swarms.
+
+Keep diagnostic tools read-only. Never invent telemetry. Distinguish facts from hypotheses.
+
+Do not implement later roadmap phases unless the user explicitly asks.
