@@ -1,11 +1,13 @@
 # Demo scenarios
 
-Placeholder for later phases. Planned simulated incidents include:
+Approved synthetic ShopSphere incidents live under `data/scenarios/`. Ground truth stays in `data/scenarios/ground_truth/` and is used only by the offline evaluator.
 
-- Payment database connection pool exhaustion
-- Payment provider latency
-- Order queue backlog
-- Notification credential failures
-- Unknown incidents with insufficient or conflicting evidence
+| ID | Family |
+| --- | --- |
+| IP-01-A … IP-01-E | Payment database / pool mechanisms |
+| IP-02 | PayOrbis timeout and unknown payment outcome |
+| IP-03 | Notification / RabbitMQ backlog |
+| IP-04 | MsgGrid credential rejection |
+| IP-05 | Conflicting or incomplete evidence; must remain inconclusive |
 
-Do not invent telemetry here during bootstrap.
+Start a run with `POST /v1/investigations` or the NiceGUI console. Do not invent telemetry.

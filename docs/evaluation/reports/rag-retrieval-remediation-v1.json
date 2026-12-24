@@ -1,0 +1,619 @@
+{
+  "kind": "retrieval",
+  "dataset_version": "rag-eval-v1",
+  "config": {
+    "pipeline_version": "rag-phase4",
+    "embedding_model": "embeddinggemma",
+    "embedding_fingerprint": "149cfdf67fc2229e82ac3393706eae196f2394a49a74adde0b29e529b9671972",
+    "dense_k": 20,
+    "keyword_k": 20,
+    "rrf_k": 60,
+    "fused_top_k": 10,
+    "reranker_id": "noop_v1",
+    "context_target_tokens": 3000,
+    "context_max_tokens": 4000,
+    "max_chunks_per_document": 4,
+    "tokenizer": "incidentpilot_regex_v1",
+    "fts_config": "simple",
+    "distance": "cosine"
+  },
+  "index": {
+    "index_version_id": "d94189c1-6369-45eb-925f-32187d825053",
+    "index_version_number": 1,
+    "registry_hash": "84bb91ce17e3f8c07d6d99ed61d5499ac97e7bd58de42d3b79859dc67fe5f786",
+    "chunk_count": 138,
+    "document_count": 39
+  },
+  "per_query": [
+    {
+      "id": "RQ-01",
+      "category": "payment_connectivity",
+      "status": "ok",
+      "retrieval_status": "ok",
+      "context_status": "ready",
+      "stages": {
+        "dense": {
+          "precision@5": 0.6,
+          "precision@10": 0.375,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9651954696014428
+        },
+        "keyword": {
+          "precision@5": 0.2,
+          "precision@10": 0.3,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 1.0,
+          "mrr": 0.2,
+          "ndcg@10": 0.4458956616804447
+        },
+        "rrf": {
+          "precision@5": 0.6,
+          "precision@10": 0.5,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9651954696014428
+        },
+        "rerank": {
+          "precision@5": 0.6,
+          "precision@10": 0.5,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9651954696014428
+        },
+        "context": {
+          "precision@5": 0.6,
+          "precision@10": 0.5,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9651954696014428,
+          "context_precision": 0.5,
+          "context_recall": 1.0
+        }
+      },
+      "retrieved_document_ids": [
+        "RUN-PAY-001",
+        "ARC-PAY-001",
+        "ARC-DB-001",
+        "CO-CFG-001",
+        "ARC-SYS-001",
+        "CO-DEP-001"
+      ],
+      "cited_document_ids": [
+        "RUN-PAY-001",
+        "ARC-PAY-001",
+        "ARC-DB-001",
+        "CO-CFG-001",
+        "ARC-SYS-001",
+        "CO-DEP-001"
+      ]
+    },
+    {
+      "id": "RQ-02",
+      "category": "payment_provider",
+      "status": "ok",
+      "retrieval_status": "ok",
+      "context_status": "ready",
+      "stages": {
+        "dense": {
+          "precision@5": 0.2,
+          "precision@10": 0.375,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8035584125443652
+        },
+        "keyword": {
+          "precision@5": 0.2,
+          "precision@10": 0.1,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.3333333333333333,
+          "mrr": 0.2,
+          "ndcg@10": 0.20567105523212453
+        },
+        "rrf": {
+          "precision@5": 0.6,
+          "precision@10": 0.5,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8518080397362219
+        },
+        "rerank": {
+          "precision@5": 0.6,
+          "precision@10": 0.5,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8518080397362219
+        },
+        "context": {
+          "precision@5": 0.6,
+          "precision@10": 0.5,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8518080397362219,
+          "context_precision": 0.5,
+          "context_recall": 1.0
+        }
+      },
+      "retrieved_document_ids": [
+        "RUN-PAY-002",
+        "ARC-PAY-001",
+        "PM-PLT-2024-09-30",
+        "RUN-PAY-003",
+        "ARC-EXT-001",
+        "RUN-PAY-001"
+      ],
+      "cited_document_ids": [
+        "RUN-PAY-002",
+        "ARC-PAY-001",
+        "PM-PLT-2024-09-30",
+        "RUN-PAY-003",
+        "ARC-EXT-001",
+        "RUN-PAY-001"
+      ]
+    },
+    {
+      "id": "RQ-03",
+      "category": "queues_consumers",
+      "status": "ok",
+      "retrieval_status": "ok",
+      "context_status": "ready",
+      "stages": {
+        "dense": {
+          "precision@5": 0.2,
+          "precision@10": 0.4,
+          "recall@5": 0.25,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.7735559603338731
+        },
+        "keyword": {
+          "precision@5": 0.2,
+          "precision@10": 0.3,
+          "recall@5": 0.25,
+          "recall@10": 0.75,
+          "mrr": 0.2,
+          "ndcg@10": 0.38084949364512294
+        },
+        "rrf": {
+          "precision@5": 0.4,
+          "precision@10": 0.42857142857142855,
+          "recall@5": 0.5,
+          "recall@10": 0.75,
+          "mrr": 0.5,
+          "ndcg@10": 0.4934174077439707
+        },
+        "rerank": {
+          "precision@5": 0.4,
+          "precision@10": 0.42857142857142855,
+          "recall@5": 0.5,
+          "recall@10": 0.75,
+          "mrr": 0.5,
+          "ndcg@10": 0.4934174077439707
+        },
+        "context": {
+          "precision@5": 0.4,
+          "precision@10": 0.42857142857142855,
+          "recall@5": 0.5,
+          "recall@10": 0.75,
+          "mrr": 0.5,
+          "ndcg@10": 0.4934174077439707,
+          "context_precision": 0.42857142857142855,
+          "context_recall": 0.75
+        }
+      },
+      "retrieved_document_ids": [
+        "ARC-SYS-001",
+        "ARC-Q-001",
+        "CO-DEP-001",
+        "CO-CFG-001",
+        "ARC-ORD-001",
+        "CO-OVERVIEW-001",
+        "RUN-ORD-001"
+      ],
+      "cited_document_ids": [
+        "ARC-SYS-001",
+        "ARC-Q-001",
+        "CO-DEP-001",
+        "CO-CFG-001",
+        "ARC-ORD-001",
+        "CO-OVERVIEW-001",
+        "RUN-ORD-001"
+      ]
+    },
+    {
+      "id": "RQ-04",
+      "category": "notification_auth",
+      "status": "ok",
+      "retrieval_status": "ok",
+      "context_status": "ready",
+      "stages": {
+        "dense": {
+          "precision@5": 0.4,
+          "precision@10": 0.3,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8530513699711433
+        },
+        "keyword": {
+          "precision@5": 0.4,
+          "precision@10": 0.2,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg@10": 0.6993694869720469
+        },
+        "rrf": {
+          "precision@5": 0.4,
+          "precision@10": 0.4,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg@10": 0.6993694869720469
+        },
+        "rerank": {
+          "precision@5": 0.4,
+          "precision@10": 0.4,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg@10": 0.6993694869720469
+        },
+        "context": {
+          "precision@5": 0.4,
+          "precision@10": 0.4,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg@10": 0.6993694869720469,
+          "context_precision": 0.4,
+          "context_recall": 0.6666666666666666
+        }
+      },
+      "retrieved_document_ids": [
+        "RUN-NOT-001",
+        "ARC-NOT-001",
+        "PM-NOT-2024-08-12",
+        "RUN-ORD-001",
+        "CO-DEP-001"
+      ],
+      "cited_document_ids": [
+        "RUN-NOT-001",
+        "ARC-NOT-001",
+        "PM-NOT-2024-08-12",
+        "RUN-ORD-001",
+        "CO-DEP-001"
+      ]
+    },
+    {
+      "id": "RQ-05",
+      "category": "uncertainty",
+      "status": "ok",
+      "retrieval_status": "ok",
+      "context_status": "ready",
+      "stages": {
+        "dense": {
+          "precision@5": 0.4,
+          "precision@10": 0.3,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9556956695617674
+        },
+        "keyword": {
+          "precision@5": 0.4,
+          "precision@10": 0.2,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg@10": 0.7974779478881874
+        },
+        "rrf": {
+          "precision@5": 0.4,
+          "precision@10": 0.3333333333333333,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg@10": 0.8670870086853021
+        },
+        "rerank": {
+          "precision@5": 0.4,
+          "precision@10": 0.3333333333333333,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg@10": 0.8670870086853021
+        },
+        "context": {
+          "precision@5": 0.4,
+          "precision@10": 0.3333333333333333,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg@10": 0.8670870086853021,
+          "context_precision": 0.3333333333333333,
+          "context_recall": 0.6666666666666666
+        }
+      },
+      "retrieved_document_ids": [
+        "RUN-GEN-002",
+        "POL-EVD-001",
+        "ARC-IP-MAP-001",
+        "PM-PLT-2024-09-30",
+        "ARC-OBS-001",
+        "ARC-SYS-001"
+      ],
+      "cited_document_ids": [
+        "RUN-GEN-002",
+        "POL-EVD-001",
+        "ARC-IP-MAP-001",
+        "PM-PLT-2024-09-30",
+        "ARC-OBS-001",
+        "ARC-SYS-001"
+      ]
+    },
+    {
+      "id": "RQ-06",
+      "category": "cross_service",
+      "status": "ok",
+      "retrieval_status": "ok",
+      "context_status": "ready",
+      "stages": {
+        "dense": {
+          "precision@5": 0.4,
+          "precision@10": 0.3,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 1.0,
+          "mrr": 0.25,
+          "ndcg@10": 0.5146626881210367
+        },
+        "keyword": {
+          "precision@5": 0.6,
+          "precision@10": 0.3,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9651954696014428
+        },
+        "rrf": {
+          "precision@5": 0.4,
+          "precision@10": 0.375,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8860866087646527
+        },
+        "rerank": {
+          "precision@5": 0.4,
+          "precision@10": 0.375,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8860866087646527
+        },
+        "context": {
+          "precision@5": 0.4,
+          "precision@10": 0.375,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8860866087646527,
+          "context_precision": 0.375,
+          "context_recall": 1.0
+        }
+      },
+      "retrieved_document_ids": [
+        "CO-DEP-001",
+        "ARC-ORD-001",
+        "ARC-SYS-001",
+        "ARC-PAY-001",
+        "CO-OVERVIEW-001",
+        "RUN-PAY-001",
+        "CO-INV-001",
+        "CO-CFG-001"
+      ],
+      "cited_document_ids": [
+        "CO-DEP-001",
+        "ARC-ORD-001",
+        "ARC-SYS-001",
+        "ARC-PAY-001",
+        "CO-OVERVIEW-001",
+        "RUN-PAY-001",
+        "CO-INV-001",
+        "CO-CFG-001"
+      ]
+    },
+    {
+      "id": "RQ-07",
+      "category": "health_deploy",
+      "status": "ok",
+      "retrieval_status": "ok",
+      "context_status": "ready",
+      "stages": {
+        "dense": {
+          "precision@5": 0.2,
+          "precision@10": 0.1,
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "mrr": 0.5,
+          "ndcg@10": 0.4796249331362629
+        },
+        "keyword": {
+          "precision@5": 0.0,
+          "precision@10": 0.1,
+          "recall@5": 0.0,
+          "recall@10": 0.5,
+          "mrr": 0.1111111111111111,
+          "ndcg@10": 0.22883924989280793
+        },
+        "rrf": {
+          "precision@5": 0.2,
+          "precision@10": 0.16666666666666666,
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "mrr": 0.3333333333333333,
+          "ndcg@10": 0.38009376671593426
+        },
+        "rerank": {
+          "precision@5": 0.2,
+          "precision@10": 0.16666666666666666,
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "mrr": 0.3333333333333333,
+          "ndcg@10": 0.38009376671593426
+        },
+        "context": {
+          "precision@5": 0.2,
+          "precision@10": 0.16666666666666666,
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "mrr": 0.3333333333333333,
+          "ndcg@10": 0.38009376671593426,
+          "context_precision": 0.16666666666666666,
+          "context_recall": 0.5
+        }
+      },
+      "retrieved_document_ids": [
+        "CO-INV-001",
+        "ARC-SYS-001",
+        "DEP-003",
+        "ARC-IP-MAP-001",
+        "CO-OVERVIEW-001",
+        "RUN-PAY-002"
+      ],
+      "cited_document_ids": [
+        "CO-INV-001",
+        "ARC-SYS-001",
+        "DEP-003",
+        "ARC-IP-MAP-001",
+        "CO-OVERVIEW-001",
+        "RUN-PAY-002"
+      ]
+    },
+    {
+      "id": "RQ-08",
+      "category": "logging_policy",
+      "status": "ok",
+      "retrieval_status": "ok",
+      "context_status": "ready",
+      "stages": {
+        "dense": {
+          "precision@5": 0.4,
+          "precision@10": 0.2,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0
+        },
+        "keyword": {
+          "precision@5": 0.4,
+          "precision@10": 0.2,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.6741744480487545
+        },
+        "rrf": {
+          "precision@5": 0.4,
+          "precision@10": 0.2857142857142857,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8597186998521972
+        },
+        "rerank": {
+          "precision@5": 0.4,
+          "precision@10": 0.2857142857142857,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8597186998521972
+        },
+        "context": {
+          "precision@5": 0.4,
+          "precision@10": 0.2857142857142857,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8597186998521972,
+          "context_precision": 0.2857142857142857,
+          "context_recall": 1.0
+        }
+      },
+      "retrieved_document_ids": [
+        "POL-IR-001",
+        "POL-LOG-001",
+        "POL-SAFE-001",
+        "PM-PLT-2024-09-30",
+        "POL-EVD-001",
+        "RUN-GEN-001",
+        "ARC-IP-MAP-001"
+      ],
+      "cited_document_ids": [
+        "POL-IR-001",
+        "POL-LOG-001",
+        "POL-SAFE-001",
+        "PM-PLT-2024-09-30",
+        "POL-EVD-001",
+        "RUN-GEN-001",
+        "ARC-IP-MAP-001"
+      ]
+    }
+  ],
+  "aggregate": {
+    "dense": {
+      "precision@5": 0.35,
+      "precision@10": 0.2938,
+      "recall@5": 0.6354,
+      "recall@10": 0.9375,
+      "mrr": 0.8438,
+      "ndcg@10": 0.7932
+    },
+    "keyword": {
+      "precision@5": 0.3,
+      "precision@10": 0.2125,
+      "recall@5": 0.5312,
+      "recall@10": 0.7396,
+      "mrr": 0.5889,
+      "ndcg@10": 0.5497
+    },
+    "rrf": {
+      "precision@5": 0.425,
+      "precision@10": 0.3737,
+      "recall@5": 0.75,
+      "recall@10": 0.8229,
+      "mrr": 0.8542,
+      "ndcg@10": 0.7503
+    },
+    "rerank": {
+      "precision@5": 0.425,
+      "precision@10": 0.3737,
+      "recall@5": 0.75,
+      "recall@10": 0.8229,
+      "mrr": 0.8542,
+      "ndcg@10": 0.7503
+    },
+    "context": {
+      "precision@5": 0.425,
+      "precision@10": 0.3737,
+      "recall@5": 0.75,
+      "recall@10": 0.8229,
+      "mrr": 0.8542,
+      "ndcg@10": 0.7503,
+      "context_precision": 0.3737,
+      "context_recall": 0.8229
+    },
+    "n_ok": 8
+  },
+  "failed_tests": [],
+  "quality_threshold": null,
+  "note": "No pass/fail quality gate. This is a baseline measurement."
+}

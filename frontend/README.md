@@ -1,15 +1,34 @@
-# Incident Console (deferred)
+# Incident Console
 
-The UI is a **Python** app, not Next.js. Framework: **NiceGUI** (same 3.11 interpreter / `uv` as the backend). It will call the FastAPI API over HTTP.
+Python **NiceGUI** UI. It calls FastAPI over HTTP. Not Next.js.
 
-Do not scaffold the console until that roadmap phase is explicitly started.
+## Run
 
-## Planned screens
+Start the API, then the console (same `backend/.venv`):
 
-1. Incident intake form
-2. Investigation progress
-3. Investigation timeline
-4. Evidence cards
-5. Root-cause hypotheses
-6. Counter-evidence
-7. Final investigation report
+```bash
+cd backend
+uv run uvicorn app.main:app --reload --port 8000
+uv run python -m app.console
+```
+
+- API: http://127.0.0.1:8000
+- Console: http://127.0.0.1:8080
+- Health: http://127.0.0.1:8000/health
+
+## Screens
+
+Application shell with sidebar navigation:
+
+1. Overview — API health and dependency checks
+2. New Investigation — intake and result
+3. Investigations — runs from this browser session only
+4. Evidence Explorer — `EVD-TOOL-*` rows from the selected session run
+5. Knowledge Base — resolved `[K#]` citations, titles, types, paths, and excerpts
+6. Evaluation — no scores (the API does not serve them)
+7. Observability — dependency reachability and the Phoenix URL
+8. Settings — read-only console configuration
+
+Light and dark themes are available from the top bar.
+
+The console never reads ground truth and never offers production remediation.

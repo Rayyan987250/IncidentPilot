@@ -1,0 +1,33 @@
+dataset_version: rag-eval-v1
+kind: generation
+notes: >
+  Reference knowledge is from approved documents, not scenario ground truth.
+  Full RAGAS answer scoring waits on the investigation workflow (Phase 10).
+cases:
+  - id: GQ-01
+    category: payment_provider
+    query: >
+      After a network timeout to PayOrbis, can ShopSphere treat the charge as failed?
+    expected_document_ids:
+      - RUN-PAY-002
+      - ARC-EXT-001
+    reference_knowledge_points:
+      - unknown outcome after timeout is not a confirmed failed charge
+      - idempotent retries should reuse the same key
+    reference_answer: >
+      A client timeout does not prove the provider declined or charged. Treat the
+      outcome as unknown unless later evidence confirms it. Retries must reuse the
+      idempotency key.
+  - id: GQ-02
+    category: uncertainty
+    query: >
+      If metrics required for a hypothesis are missing, what should the investigation do?
+    expected_document_ids:
+      - RUN-GEN-002
+      - POL-EVD-001
+    reference_knowledge_points:
+      - do not invent telemetry
+      - distinguish facts from hypotheses
+    reference_answer: >
+      Do not invent missing telemetry. Keep hypotheses separate from observed facts
+      and record insufficient evidence rather than asserting a root cause.

@@ -1,6 +1,7 @@
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 
 from app import __version__
 from app.api.router import api_router
@@ -22,9 +23,19 @@ def create_app() -> FastAPI:
     settings = get_settings()
     application = FastAPI(
         title="IncidentPilot",
-        description="Agentic SRE incident investigation system (bootstrap)",
+        description="Lab SRE incident investigation (read-only diagnostics)",
         version=__version__,
         lifespan=lifespan,
+    )
+    application.add_middleware(
+        CORSMiddleware,
+        allow_origins=[
+            "http://localhost:8080",
+            "http://127.0.0.1:8080",
+        ],
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
     )
     register_exception_handlers(application)
     application.include_router(api_router)

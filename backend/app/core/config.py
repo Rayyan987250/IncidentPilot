@@ -35,6 +35,21 @@ class Settings(BaseSettings):
     phoenix_project_name: str = "incidentpilot"
     phoenix_enabled: bool = True
 
+    rag_embed_batch_size: int = 16
+    rag_embed_max_retries: int = 3
+    rag_dense_candidate_count: int = 20
+    rag_keyword_candidate_count: int = 20
+    rag_rrf_k: int = 60
+    rag_fused_top_k: int = 10
+    rag_context_target_tokens: int = 3000
+    rag_context_max_tokens: int = 4000
+    rag_max_chunks_per_document: int = 4
+    rag_overlap_jaccard: float = 0.85
+
+    api_public_url: str = "http://127.0.0.1:8000"
+    console_host: str = "127.0.0.1"
+    console_port: int = 8080
+
     def ollama_url_for_runtime(self) -> str:
         """Ollama runs on the Mac host; remap when the API is containerized."""
         if self.app_in_docker and "localhost" in self.ollama_base_url:

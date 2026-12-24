@@ -43,6 +43,9 @@ private_uploads/
 .idea/
 *.swp
 
+# Accidental nested git backup
+.git-sha1-backup/
+
 # Node (future frontend)
 frontend/node_modules/
 frontend/.next/

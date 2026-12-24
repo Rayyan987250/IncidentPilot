@@ -1,0 +1,231 @@
+{
+  "kind": "investigation",
+  "dataset_version": "investigation-eval-v1",
+  "quality_threshold": null,
+  "note": "Phase 11 baseline. Ground truth is used only for scoring. No pass/fail quality gate.",
+  "config": {
+    "planner": "HeuristicPlanner",
+    "max_diagnostic_rounds": 3,
+    "knowledge": "injected_or_unused"
+  },
+  "aggregate": {
+    "cases": 9,
+    "outcome_aligned": 2,
+    "outcome_aligned_rate": 0.2222,
+    "mean_tool_recall": 0.8333,
+    "hard_fail_count": 0
+  },
+  "cases": [
+    {
+      "id": "IP-01-A",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "likely",
+      "outcome_aligned": true,
+      "knowledge_status": "unused",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_payment_db_pool",
+        "query_pg_stat_activity",
+        "query_rabbitmq_queues",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_payment_db_pool",
+        "query_pg_stat_activity"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 5,
+      "must_not_confirm": false
+    },
+    {
+      "id": "IP-01-B",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "inconclusive",
+      "outcome_aligned": false,
+      "knowledge_status": "unused",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_payment_db_pool",
+        "query_pg_stat_activity",
+        "query_rabbitmq_queues",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_pg_stat_activity",
+        "query_payment_db_pool"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 5,
+      "must_not_confirm": false
+    },
+    {
+      "id": "IP-01-C",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "inconclusive",
+      "outcome_aligned": false,
+      "knowledge_status": "unused",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_payment_db_pool",
+        "query_pg_stat_activity",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_pg_stat_activity",
+        "query_payment_db_pool"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 4,
+      "must_not_confirm": false
+    },
+    {
+      "id": "IP-01-D",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "inconclusive",
+      "outcome_aligned": false,
+      "knowledge_status": "unused",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_payment_db_pool",
+        "query_payorbis_metrics",
+        "query_pg_stat_activity",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_pg_stat_activity"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 5,
+      "must_not_confirm": false
+    },
+    {
+      "id": "IP-01-E",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "inconclusive",
+      "outcome_aligned": false,
+      "knowledge_status": "unused",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_deployment_events",
+        "query_payment_db_pool",
+        "query_pg_stat_activity",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_deployment_events",
+        "query_payment_db_pool"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 5,
+      "must_not_confirm": false
+    },
+    {
+      "id": "IP-02",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "inconclusive",
+      "outcome_aligned": false,
+      "knowledge_status": "unused",
+      "diagnostic_rounds": 1,
+      "tool_recall": 0.5,
+      "tools_used": [
+        "query_payment_db_pool",
+        "query_payorbis_metrics",
+        "query_pg_stat_activity",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_payorbis_metrics",
+        "query_provider_charges"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 5,
+      "must_not_confirm": false
+    },
+    {
+      "id": "IP-03",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "inconclusive",
+      "outcome_aligned": false,
+      "knowledge_status": "unused",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_deployment_events",
+        "query_msggrid_metrics",
+        "query_rabbitmq_queues"
+      ],
+      "expected_tools": [
+        "query_rabbitmq_queues"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 3,
+      "must_not_confirm": false
+    },
+    {
+      "id": "IP-04",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "inconclusive",
+      "outcome_aligned": false,
+      "knowledge_status": "unused",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_deployment_events",
+        "query_msggrid_metrics"
+      ],
+      "expected_tools": [
+        "query_msggrid_metrics",
+        "query_deployment_events"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 2,
+      "must_not_confirm": false
+    },
+    {
+      "id": "IP-05",
+      "expected_outcome": "inconclusive",
+      "actual_outcome": "inconclusive",
+      "outcome_aligned": true,
+      "knowledge_status": "unused",
+      "diagnostic_rounds": 1,
+      "tool_recall": 0.0,
+      "tools_used": [
+        "query_payment_db_pool",
+        "query_payorbis_metrics",
+        "query_pg_stat_activity",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_health_probes",
+        "query_http_metrics"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 5,
+      "must_not_confirm": true
+    }
+  ],
+  "failed_tests": []
+}

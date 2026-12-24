@@ -1,0 +1,36 @@
+{
+  "kind": "generation",
+  "dataset_version": "rag-eval-v1",
+  "config": {
+    "library": "ragas",
+    "metrics": [
+      "faithfulness",
+      "answer_relevancy",
+      "context_precision",
+      "context_recall"
+    ],
+    "evaluator_model": "qwen3:4b",
+    "embedding_model": "embeddinggemma",
+    "note": "LLM-based evaluation is not ground truth. Default pytest does not call RAGAS."
+  },
+  "ragas": {
+    "status": "skipped",
+    "reason": "ragas_disabled",
+    "config": {
+      "library": "ragas",
+      "metrics": [
+        "faithfulness",
+        "answer_relevancy",
+        "context_precision",
+        "context_recall"
+      ],
+      "evaluator_model": "qwen3:4b",
+      "embedding_model": "embeddinggemma",
+      "note": "LLM-based evaluation is not ground truth. Default pytest does not call RAGAS."
+    },
+    "n_samples": 2
+  },
+  "n_cases": 2,
+  "note": "Generation answers come from the investigation workflow (Phase 10). This report records dataset identity and RAGAS configuration only unless --ragas is set.",
+  "quality_threshold": null
+}

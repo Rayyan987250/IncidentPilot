@@ -1,6 +1,6 @@
-# Architecture overview (Phase 0)
+# Architecture overview
 
-IncidentPilot is a **modular monolith**. One FastAPI process, one LlamaIndex Workflow (later), one PostgreSQL database with pgvector.
+IncidentPilot is a **modular monolith**. One FastAPI process, one LlamaIndex Workflow, one PostgreSQL database with pgvector.
 
 ## Simulated domain
 
@@ -14,7 +14,7 @@ Investigations combine operational documents, structured telemetry, and read-onl
 
 ## Storage
 
-PostgreSQL stores application data, operational telemetry, RAG chunks/embeddings, and evidence records. pgvector provides dense retrieval. PostgreSQL full-text search will support keyword retrieval later. There is no second vector database.
+PostgreSQL stores application data, operational telemetry, RAG chunks/embeddings, and evidence records. pgvector provides dense retrieval. PostgreSQL full-text search (`simple` + sanitized OR `to_tsquery`) supports keyword retrieval. There is no second vector database.
 
 ## Inference
 
@@ -27,7 +27,7 @@ The same embedding model must be used for indexing and query.
 
 ## Observability
 
-Arize Phoenix on `localhost:6006`. OpenTelemetry + OpenInference will instrument LlamaIndex in later phases. Traces must contain synthetic data only.
+Arize Phoenix on `localhost:6006`. OpenTelemetry exports OTLP HTTP traces to `/v1/traces`. Investigation and RAG stages emit explicit spans. Traces must contain synthetic data only.
 
 ## Explicit non-goals for MVP
 

@@ -27,6 +27,7 @@ services:
       - "6006:6006"
     environment:
       PHOENIX_WORKING_DIR: /data
+      PHOENIX_ENABLE_AUTH: "false"
     volumes:
       - incidentpilot_phoenix_data:/data
     healthcheck:

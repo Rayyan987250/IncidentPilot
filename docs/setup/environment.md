@@ -8,7 +8,7 @@
 - Docker Desktop
 - Ollama on the host
 - Git
-- Node.js 20+ (frontend is deferred; documented only)
+- NiceGUI console (same Python 3.11 / uv as the backend)
 
 ## First-time setup
 
@@ -31,6 +31,7 @@ uv run uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 Health: `http://localhost:8000/health`  
 Dependencies: `http://localhost:8000/health/dependencies`  
+Readiness: `http://localhost:8000/health/ready`  
 Phoenix: `http://localhost:6006`  
 PostgreSQL: `localhost:5432`  
 Ollama: `http://localhost:11434`
@@ -60,6 +61,12 @@ The API runs on macOS by default and uses `localhost`.
 
 If the API later runs in Compose, set `APP_IN_DOCKER=true` so Ollama is reached at `host.docker.internal`.
 
-## Frontend (deferred)
+## Frontend (NiceGUI)
 
-Python NiceGUI console. See `frontend/README.md`. Node.js is not required.
+See `frontend/README.md`. From `backend/`:
+
+```bash
+uv run python -m app.console
+```
+
+Console: `http://127.0.0.1:8080` (calls `http://127.0.0.1:8000`). Node.js is not required.

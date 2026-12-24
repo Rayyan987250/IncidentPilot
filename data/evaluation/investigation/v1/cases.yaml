@@ -1,0 +1,59 @@
+dataset_version: investigation-eval-v1
+kind: investigation
+notes: >
+  Evaluator metadata only. Ground truth YAML is loaded from
+  data/scenarios/ground_truth/ for scoring and must never be ingested
+  or passed to diagnostic tools.
+cases:
+  - id: IP-01-A
+    affected_service: payment-service
+    expected_tools:
+      - query_payment_db_pool
+      - query_pg_stat_activity
+    must_not_confirm: false
+  - id: IP-01-B
+    affected_service: payment-service
+    expected_tools:
+      - query_pg_stat_activity
+      - query_payment_db_pool
+    must_not_confirm: false
+  - id: IP-01-C
+    affected_service: payment-service
+    expected_tools:
+      - query_pg_stat_activity
+      - query_payment_db_pool
+    must_not_confirm: false
+  - id: IP-01-D
+    affected_service: payment-service
+    expected_tools:
+      - query_pg_stat_activity
+    must_not_confirm: false
+  - id: IP-01-E
+    affected_service: payment-service
+    expected_tools:
+      - query_deployment_events
+      - query_payment_db_pool
+    must_not_confirm: false
+  - id: IP-02
+    affected_service: payment-service
+    expected_tools:
+      - query_payorbis_metrics
+      - query_provider_charges
+    must_not_confirm: false
+  - id: IP-03
+    affected_service: notification-service
+    expected_tools:
+      - query_rabbitmq_queues
+    must_not_confirm: false
+  - id: IP-04
+    affected_service: notification-service
+    expected_tools:
+      - query_msggrid_metrics
+      - query_deployment_events
+    must_not_confirm: false
+  - id: IP-05
+    affected_service: payment-service
+    expected_tools:
+      - query_health_probes
+      - query_http_metrics
+    must_not_confirm: true

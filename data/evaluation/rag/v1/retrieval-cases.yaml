@@ -1,0 +1,105 @@
+dataset_version: rag-eval-v1
+kind: retrieval
+notes: >
+  User-style questions over the approved knowledge base. Expected IDs come from
+  catalog mapping themes, not incident ground-truth causes or timelines.
+cases:
+  - id: RQ-01
+    category: payment_connectivity
+    query: >
+      Checkout is slow and payment-service logs mention connection pool timeouts.
+      Which operational documents explain application pools versus PostgreSQL backends?
+    expected_document_ids:
+      - RUN-PAY-001
+      - ARC-DB-001
+      - ARC-PAY-001
+    relevance_grades:
+      RUN-PAY-001: 2
+      ARC-DB-001: 2
+      ARC-PAY-001: 1
+  - id: RQ-02
+    category: payment_provider
+    query: >
+      Calls to PayOrbis hang near ten seconds and the payment outcome is unknown.
+      What should on-call read first?
+    expected_document_ids:
+      - RUN-PAY-002
+      - ARC-EXT-001
+      - RUN-PAY-003
+    relevance_grades:
+      RUN-PAY-002: 2
+      ARC-EXT-001: 2
+      RUN-PAY-003: 1
+  - id: RQ-03
+    category: queues_consumers
+    query: >
+      The order queue depth is climbing. How do consumers and RabbitMQ work in ShopSphere?
+    expected_document_ids:
+      - RUN-ORD-001
+      - RUN-ORD-002
+      - ARC-Q-001
+      - ARC-ORD-001
+    relevance_grades:
+      RUN-ORD-001: 2
+      RUN-ORD-002: 2
+      ARC-Q-001: 2
+      ARC-ORD-001: 1
+  - id: RQ-04
+    category: notification_auth
+    query: >
+      Notification callbacks are getting 403 from the provider. Which docs cover
+      authentication and credential handling?
+    expected_document_ids:
+      - RUN-NOT-001
+      - ARC-NOT-001
+      - POL-SEC-001
+    relevance_grades:
+      RUN-NOT-001: 2
+      POL-SEC-001: 2
+      ARC-NOT-001: 1
+  - id: RQ-05
+    category: uncertainty
+    query: >
+      Telemetry is incomplete and I should not invent a root cause. What does the
+      knowledge base say about insufficient evidence?
+    expected_document_ids:
+      - RUN-GEN-002
+      - POL-EVD-001
+      - RUN-GEN-001
+    relevance_grades:
+      RUN-GEN-002: 2
+      POL-EVD-001: 2
+      RUN-GEN-001: 1
+  - id: RQ-06
+    category: cross_service
+    query: >
+      Checkout involves payment, orders, and notifications. Do not assume a single service.
+    expected_document_ids:
+      - ARC-SYS-001
+      - CO-DEP-001
+      - CO-INV-001
+    relevance_grades:
+      ARC-SYS-001: 2
+      CO-DEP-001: 2
+      CO-INV-001: 1
+    filters: {}
+  - id: RQ-07
+    category: health_deploy
+    query: >
+      How do ShopSphere health endpoints distinguish liveness from readiness?
+    expected_document_ids:
+      - DEP-003
+      - ARC-PAY-001
+    relevance_grades:
+      DEP-003: 2
+      ARC-PAY-001: 1
+  - id: RQ-08
+    category: logging_policy
+    query: >
+      What is the policy for logging and monitoring during an incident?
+    expected_document_ids:
+      - POL-LOG-001
+      - POL-IR-001
+    relevance_grades:
+      POL-LOG-001: 2
+      POL-IR-001: 1

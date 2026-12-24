@@ -25,18 +25,7 @@ Future Cursor agents MUST follow these rules.
 
 ## Bootstrap vs later phases
 
-Phase 0 (this repository foundation) covers environment, dependencies, FastAPI health, PostgreSQL, Phoenix, tests, and docs.
-
-Do **not** implement unless explicitly asked:
-
-- Synthetic incident scenarios
-- Full log or document ingestion
-- Hybrid retrieval pipeline
-- Diagnostic tools
-- Agentic investigation workflow
-- Root-cause analysis
-- Incident report generation
-- Frontend dashboard
+Phase 0 established environment, dependencies, FastAPI health, PostgreSQL, Phoenix, tests, and docs. Later approved phases added the RAG index, diagnostic tools, investigation workflow, API, and NiceGUI console. Do not implement unapproved future work such as persistent investigation history, production remediation, or extra infrastructure.
 
 ## Stack lock
 

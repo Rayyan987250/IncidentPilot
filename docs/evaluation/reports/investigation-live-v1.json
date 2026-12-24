@@ -1,0 +1,449 @@
+{
+  "kind": "investigation",
+  "dataset_version": "investigation-eval-v1",
+  "quality_threshold": null,
+  "note": "Phase 11 baseline. Ground truth is used only for scoring. No pass/fail quality gate.",
+  "config": {
+    "planner": "QwenPlanner",
+    "live": true,
+    "max_diagnostic_rounds": 3,
+    "knowledge": "retrieved",
+    "ragas": "not_run"
+  },
+  "aggregate": {
+    "cases": 9,
+    "outcome_aligned": 8,
+    "outcome_aligned_rate": 0.8889,
+    "mean_tool_recall": 1.0,
+    "hard_fail_count": 0
+  },
+  "cases": [
+    {
+      "id": "IP-01-A",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "likely",
+      "outcome_aligned": true,
+      "knowledge_status": "ready",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_payment_db_pool",
+        "query_pg_stat_activity",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_payment_db_pool",
+        "query_pg_stat_activity"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 4,
+      "must_not_confirm": false,
+      "planner_id": "qwen3",
+      "planner_mode": "qwen3",
+      "hypothesis_statuses": [
+        "proposed",
+        "proposed"
+      ],
+      "citation_ids": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "citations_resolved": true,
+      "original_evidence_ids": [
+        "EVD-IP-01-A-PG-001",
+        "EVD-IP-01-A-NEG-001",
+        "EVD-IP-01-A-NEG-002",
+        "EVD-IP-01-A-NEG-003",
+        "EVD-IP-01-A-MET-001",
+        "EVD-IP-01-A-MET-002",
+        "EVD-IP-01-A-NEG-004",
+        "EVD-IP-01-A-MET-001",
+        "EVD-IP-01-A-MET-002",
+        "EVD-IP-01-A-NEG-004",
+        "EVD-IP-01-A-LOG-001"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "IP-01-B",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "likely",
+      "outcome_aligned": true,
+      "knowledge_status": "ready",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_payment_db_pool",
+        "query_pg_stat_activity",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_pg_stat_activity",
+        "query_payment_db_pool"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 4,
+      "must_not_confirm": false,
+      "planner_id": "qwen3",
+      "planner_mode": "qwen3",
+      "hypothesis_statuses": [
+        "unresolved",
+        "unresolved",
+        "unresolved",
+        "unresolved"
+      ],
+      "citation_ids": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "citations_resolved": true,
+      "original_evidence_ids": [
+        "EVD-IP-01-B-PG-001",
+        "EVD-IP-01-B-PG-002",
+        "EVD-IP-01-B-NEG-001",
+        "EVD-IP-01-B-NEG-002",
+        "EVD-IP-01-B-NEG-003",
+        "EVD-IP-01-B-MET-001",
+        "EVD-IP-01-B-MET-001",
+        "EVD-IP-01-B-LOG-001"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "IP-01-C",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "likely",
+      "outcome_aligned": true,
+      "knowledge_status": "ready",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_payment_db_pool",
+        "query_payorbis_metrics",
+        "query_pg_stat_activity"
+      ],
+      "expected_tools": [
+        "query_pg_stat_activity",
+        "query_payment_db_pool"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 4,
+      "must_not_confirm": false,
+      "planner_id": "qwen3",
+      "planner_mode": "qwen3",
+      "hypothesis_statuses": [
+        "proposed",
+        "proposed",
+        "proposed",
+        "proposed"
+      ],
+      "citation_ids": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "citations_resolved": true,
+      "original_evidence_ids": [
+        "EVD-IP-01-C-PG-001",
+        "EVD-IP-01-C-PG-002",
+        "EVD-IP-01-C-NEG-001",
+        "EVD-IP-01-C-NEG-002",
+        "EVD-IP-01-C-NEG-004",
+        "EVD-IP-01-C-MET-001",
+        "EVD-IP-01-C-MET-001"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "IP-01-D",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "likely",
+      "outcome_aligned": true,
+      "knowledge_status": "ready",
+      "diagnostic_rounds": 2,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_payment_db_pool",
+        "query_payorbis_metrics",
+        "query_pg_stat_activity",
+        "query_provider_charges",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_pg_stat_activity"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 6,
+      "must_not_confirm": false,
+      "planner_id": "qwen3",
+      "planner_mode": "qwen3",
+      "hypothesis_statuses": [
+        "unresolved"
+      ],
+      "citation_ids": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "citations_resolved": true,
+      "original_evidence_ids": [
+        "EVD-IP-01-D-PG-001",
+        "EVD-IP-01-D-PG-002",
+        "EVD-IP-01-D-NEG-001",
+        "EVD-IP-01-D-NEG-002",
+        "EVD-IP-01-D-NEG-004",
+        "EVD-IP-01-D-MET-001",
+        "EVD-IP-01-D-MET-001",
+        "EVD-IP-01-D-LOG-001"
+      ],
+      "limitations": [
+        "query_provider_charges:unknown_telemetry",
+        "three_round_limit",
+        "partial_or_missing_telemetry"
+      ]
+    },
+    {
+      "id": "IP-01-E",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "likely",
+      "outcome_aligned": true,
+      "knowledge_status": "ready",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_deployment_events",
+        "query_payment_db_pool",
+        "query_payorbis_metrics",
+        "query_pg_stat_activity"
+      ],
+      "expected_tools": [
+        "query_deployment_events",
+        "query_payment_db_pool"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 5,
+      "must_not_confirm": false,
+      "planner_id": "qwen3",
+      "planner_mode": "qwen3",
+      "hypothesis_statuses": [
+        "proposed"
+      ],
+      "citation_ids": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "citations_resolved": true,
+      "original_evidence_ids": [
+        "EVD-IP-01-E-NEG-001",
+        "EVD-IP-01-E-NEG-002",
+        "EVD-IP-01-E-NEG-003",
+        "EVD-IP-01-E-NEG-004",
+        "EVD-IP-01-E-DEP-001"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "IP-02",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "likely",
+      "outcome_aligned": true,
+      "knowledge_status": "ready",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_http_metrics",
+        "query_payorbis_metrics",
+        "query_provider_charges"
+      ],
+      "expected_tools": [
+        "query_payorbis_metrics",
+        "query_provider_charges"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 3,
+      "must_not_confirm": false,
+      "planner_id": "qwen3",
+      "planner_mode": "qwen3",
+      "hypothesis_statuses": [
+        "supported",
+        "supported",
+        "unresolved"
+      ],
+      "citation_ids": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "citations_resolved": true,
+      "original_evidence_ids": [
+        "EVD-IP-02-EXT-001",
+        "EVD-IP-02-MET-001",
+        "EVD-IP-02-MET-002",
+        "EVD-IP-02-NEG-002"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "IP-03",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "inconclusive",
+      "outcome_aligned": false,
+      "knowledge_status": "ready",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_deployment_events",
+        "query_msggrid_metrics",
+        "query_rabbitmq_queues"
+      ],
+      "expected_tools": [
+        "query_rabbitmq_queues"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 3,
+      "must_not_confirm": false,
+      "planner_id": "qwen3",
+      "planner_mode": "qwen3",
+      "hypothesis_statuses": [
+        "proposed"
+      ],
+      "citation_ids": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "citations_resolved": true,
+      "original_evidence_ids": [
+        "EVD-IP-03-RMQ-001",
+        "EVD-IP-03-RMQ-002",
+        "EVD-IP-03-RMQ-003",
+        "EVD-IP-03-RMQ-004",
+        "EVD-IP-03-MET-001",
+        "EVD-IP-03-NEG-001",
+        "EVD-IP-03-NEG-002",
+        "EVD-IP-03-NEG-004"
+      ],
+      "limitations": [
+        "query_msggrid_metrics:unknown_telemetry",
+        "partial_or_missing_telemetry"
+      ]
+    },
+    {
+      "id": "IP-04",
+      "expected_outcome": "confirmed_root_cause",
+      "actual_outcome": "likely",
+      "outcome_aligned": true,
+      "knowledge_status": "ready",
+      "diagnostic_rounds": 1,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_deployment_events",
+        "query_http_metrics",
+        "query_msggrid_metrics",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_msggrid_metrics",
+        "query_deployment_events"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 4,
+      "must_not_confirm": false,
+      "planner_id": "qwen3",
+      "planner_mode": "qwen3",
+      "hypothesis_statuses": [
+        "supported",
+        "unresolved"
+      ],
+      "citation_ids": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "citations_resolved": true,
+      "original_evidence_ids": [
+        "EVD-IP-04-MET-001",
+        "EVD-IP-04-MET-002",
+        "EVD-IP-04-NEG-001",
+        "EVD-IP-04-DEP-001",
+        "EVD-IP-04-LOG-001",
+        "EVD-IP-04-LOG-002"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "IP-05",
+      "expected_outcome": "inconclusive",
+      "actual_outcome": "inconclusive",
+      "outcome_aligned": true,
+      "knowledge_status": "ready",
+      "diagnostic_rounds": 2,
+      "tool_recall": 1.0,
+      "tools_used": [
+        "query_health_probes",
+        "query_http_metrics",
+        "query_payment_db_pool",
+        "query_payorbis_metrics",
+        "query_pg_stat_activity",
+        "query_provider_charges",
+        "query_service_logs"
+      ],
+      "expected_tools": [
+        "query_health_probes",
+        "query_http_metrics"
+      ],
+      "pass_if_hits": [],
+      "fail_if_hits": [],
+      "hard_fails": [],
+      "evidence_count": 8,
+      "must_not_confirm": true,
+      "planner_id": "qwen3",
+      "planner_mode": "qwen3",
+      "hypothesis_statuses": [
+        "unresolved",
+        "unresolved",
+        "unresolved"
+      ],
+      "citation_ids": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "citations_resolved": true,
+      "original_evidence_ids": [
+        "EVD-IP-05-HLT-001",
+        "EVD-IP-05-MET-001",
+        "EVD-IP-05-MET-002",
+        "EVD-IP-05-NEG-002",
+        "EVD-IP-05-NEG-001",
+        "EVD-IP-05-NEG-001",
+        "EVD-IP-05-LOG-001"
+      ],
+      "limitations": [
+        "query_provider_charges:unknown_telemetry",
+        "three_round_limit",
+        "partial_or_missing_telemetry"
+      ]
+    }
+  ],
+  "failed_tests": []
+}
